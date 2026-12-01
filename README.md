@@ -19,26 +19,26 @@
 ## Today's board
 
 <!-- RANKING:START -->
-<img src="assets/board.svg?v=202611272215" alt="Reddit sentiment board: Retail traders load call options as broad risk appetite returns" width="100%">
+<img src="assets/board.svg?v=202612010405" alt="Reddit sentiment board: Retail loads call options as tech sentiment improves" width="100%">
 
-<sub>Updated Friday, 27 Nov 2026 · 22:15 UTC</sub>
+<sub>Updated Tuesday, 01 Dec 2026 · 04:05 UTC</sub>
 
-> **Dow Jones** 🟢 ▲ 1.18% · **S\&P 500** 🟢 ▲ 1.60% · **Nasdaq** 🟢 ▲ 2.31% · **Russell** 🟢 ▲ 1.71% · **VIX** 🔴 ▼ 11.16%
+> **Dow Jones** 🟢 ▲ 0.10% · **S\&P 500** 🟢 ▲ 0.65% · **Nasdaq** 🟢 ▲ 1.45% · **Russell** 🟢 ▲ 0.03% · **VIX** 🔴 ▼ 7.77%
 
 | # | Move | Ticker | Mentions 24h | Mood | Price | Theme | Signal |
 |--:|:-:|:--|--:|:--|--:|:--|:--|
-| 1 | – | **NVDA**<br><sub>NVIDIA</sub> | 341<br><sub>🔥 +57%</sub> | 🟢 65% bull | 🟢 ▲ 0.8% | 🛒 Dip buy | Retail traders are loading call options after the recent pullback. |
-| 2 | ▲1 | **MU**<br><sub>Micron Technology</sub> | 58<br><sub>🟢▲ +32%</sub> | – | 🟢 ▲ 7.6% | – | – |
-| 3 | ▲1 | **SNDK**<br><sub>Sandisk</sub> | 52<br><sub>🟢▲ +30%</sub> | – | 🟢 ▲ 16.0% | – | – |
-| 4 | 🆕 | **TSLA**<br><sub>Tesla</sub> | 47<br><sub>🔥 +292%</sub> | – | 🟢 ▲ 5.2% | – | – |
-| 5 | ▼3 | **AMD**<br><sub>AMD</sub> | 45<br><sub>🔴▼ -10%</sub> | – | 🟢 ▲ 4.6% | – | – |
-| 6 | ▼1 | **DTE**<br><sub>DTE Energy</sub> | 40<br><sub>🟢▲ +14%</sub> | – | 🟢 ▲ 0.1% | – | – |
-| 7 | 🆕 | **PS**<br><sub>Pluralsight</sub> | 36 | – | 🟢 ▲ 3.1% | – | – |
-| 8 | ▼2 | **SOXL**<br><sub>Direxion Shares ETF Trust - Direxion Daily Semiconductor Bul</sub> | 35<br><sub>🟢▲ +35%</sub> | 🟢 55% bull | 🟢 ▲ 14.2% | 🚀 Momentum | Traders are split between buying dips and taking fast profits. |
-| 9 | 🆕 | **GOOG**<br><sub>Alphabet \(Google\)</sub> | 32<br><sub>🔥 +220%</sub> | – | 🟢 ▲ 0.5% | – | – |
-| 10 | 🆕 | **NBIS**<br><sub>Nebius Group</sub> | 31<br><sub>🔥 +182%</sub> | – | 🟢 ▲ 5.3% | – | – |
+| 1 | – | **NVDA**<br><sub>NVIDIA</sub> | 509<br><sub>🔥 +251%</sub> | – | 🟢 ▲ 1.4% | – | – |
+| 2 | – | **MU**<br><sub>Micron Technology</sub> | 113<br><sub>🔥 +232%</sub> | – | 🟢 ▲ 6.7% | – | – |
+| 3 | ▲1 | **TSLA**<br><sub>Tesla</sub> | 98<br><sub>🔥 +292%</sub> | – | 🟢 ▲ 3.4% | – | – |
+| 4 | ▲5 | **GOOG**<br><sub>Alphabet \(Google\)</sub> | 86 | – | 🟢 ▲ 7.1% | – | – |
+| 5 | 🆕 | **GOOGL**<br><sub>Alphabet \(Google\)</sub> | 81 | – | 🟢 ▲ 7.3% | – | – |
+| 6 | 🆕 | **SPCX**<br><sub>SpaceX</sub> | 79<br><sub>🔥 +259%</sub> | – | 🟢 ▲ 3.2% | – | – |
+| 7 | 🆕 | **BE**<br><sub>Bloom Energy</sub> | 78 | 🟢 75% bull | 🟢 ▲ 18.0% | 🚀 Momentum | Retail loads short dated call options. |
+| 8 | 🆕 | **AAPL**<br><sub>Apple</sub> | 60<br><sub>🔥 +500%</sub> | – | 🔴 ▼ 1.3% | – | – |
+| 9 | ▼6 | **SNDK**<br><sub>Sandisk</sub> | 54<br><sub>🔥 +238%</sub> | – | 🟢 ▲ 5.2% | – | – |
+| 10 | ▼4 | **DTE**<br><sub>DTE Energy</sub> | 48<br><sub>🔥 +92%</sub> | – | 🔴 ▼ 0.3% | – | – |
 
-<img src="assets/trend.svg?v=202611272215" alt="Retail sentiment trend over the last sessions" width="100%">
+<img src="assets/trend.svg?v=202612010405" alt="Retail sentiment trend over the last sessions" width="100%">
 
 <sub>Mentions: ApeWisdom (measured) · Prices: last session, Yahoo Finance · Mood: AI-scored from forum text</sub><br>
 <sub>Scanning 12 communities: r/wallstreetbets · r/stocks · r/investing · r/ValueInvesting · r/StockMarket · r/options · r/Superstonk · r/RobinHood · r/smallstreetbets · r/StocksAndTrading · r/Daytrading · r/pennystocks</sub>
