@@ -19,26 +19,26 @@
 ## Today's board
 
 <!-- RANKING:START -->
-<img src="assets/board.svg?v=202612010405" alt="Reddit sentiment board: Retail loads call options as tech sentiment improves" width="100%">
+<img src="assets/board.svg?v=202612021204" alt="Reddit sentiment board: Retail builds positions across tech while momentum slows down" width="100%">
 
-<sub>Updated Tuesday, 01 Dec 2026 · 04:05 UTC</sub>
+<sub>Updated Wednesday, 02 Dec 2026 · 12:04 UTC</sub>
 
-> **Dow Jones** 🟢 ▲ 0.10% · **S\&P 500** 🟢 ▲ 0.65% · **Nasdaq** 🟢 ▲ 1.45% · **Russell** 🟢 ▲ 0.03% · **VIX** 🔴 ▼ 7.77%
+> **Dow Jones** 🟢 ▲ 0.22% · **S\&P 500** 🟢 ▲ 0.81% · **Nasdaq** 🟢 ▲ 1.31% · **Russell** 🟢 ▲ 0.54% · **VIX** 🔴 ▼ 10.70%
 
 | # | Move | Ticker | Mentions 24h | Mood | Price | Theme | Signal |
 |--:|:-:|:--|--:|:--|--:|:--|:--|
-| 1 | – | **NVDA**<br><sub>NVIDIA</sub> | 509<br><sub>🔥 +251%</sub> | – | 🟢 ▲ 1.4% | – | – |
-| 2 | – | **MU**<br><sub>Micron Technology</sub> | 113<br><sub>🔥 +232%</sub> | – | 🟢 ▲ 6.7% | – | – |
-| 3 | ▲1 | **TSLA**<br><sub>Tesla</sub> | 98<br><sub>🔥 +292%</sub> | – | 🟢 ▲ 3.4% | – | – |
-| 4 | ▲5 | **GOOG**<br><sub>Alphabet \(Google\)</sub> | 86 | – | 🟢 ▲ 7.1% | – | – |
-| 5 | 🆕 | **GOOGL**<br><sub>Alphabet \(Google\)</sub> | 81 | – | 🟢 ▲ 7.3% | – | – |
-| 6 | 🆕 | **SPCX**<br><sub>SpaceX</sub> | 79<br><sub>🔥 +259%</sub> | – | 🟢 ▲ 3.2% | – | – |
-| 7 | 🆕 | **BE**<br><sub>Bloom Energy</sub> | 78 | 🟢 75% bull | 🟢 ▲ 18.0% | 🚀 Momentum | Retail loads short dated call options. |
-| 8 | 🆕 | **AAPL**<br><sub>Apple</sub> | 60<br><sub>🔥 +500%</sub> | – | 🔴 ▼ 1.3% | – | – |
-| 9 | ▼6 | **SNDK**<br><sub>Sandisk</sub> | 54<br><sub>🔥 +238%</sub> | – | 🟢 ▲ 5.2% | – | – |
-| 10 | ▼4 | **DTE**<br><sub>DTE Energy</sub> | 48<br><sub>🔥 +92%</sub> | – | 🔴 ▼ 0.3% | – | – |
+| 1 | – | **NVDA**<br><sub>NVIDIA</sub> | 461<br><sub>🔴▼ -17%</sub> | 🟢 55% bull | 🟢 ▲ 2.7% | 🚀 Momentum | Traders lock in gains after recent runs. |
+| 2 | 🆕 | **MRVL**<br><sub>Marvell Technology Group</sub> | 164<br><sub>🔥 +1540%</sub> | 🟢 60% bull | 🟢 ▲ 6.0% | 🏭 Sector | Focus shifts to names catching fresh attention. |
+| 3 | 🆕 | **GOAT**<br><sub>VanEck Vectors ETF Trust - VanEck Vectors Morningstar Global</sub> | 121 | – | – | – | – |
+| 4 | ▼2 | **MU**<br><sub>Micron Technology</sub> | 107<br><sub>🟢▲ +1%</sub> | – | 🟢 ▲ 6.0% | – | – |
+| 5 | 🆕 | **AMD**<br><sub>AMD</sub> | 72<br><sub>🔥 +80%</sub> | – | 🟢 ▲ 8.4% | – | – |
+| 6 | ▲3 | **SNDK**<br><sub>Sandisk</sub> | 64<br><sub>🟢▲ +28%</sub> | – | 🟢 ▲ 4.5% | – | – |
+| 7 | ▲3 | **DTE**<br><sub>DTE Energy</sub> | 63<br><sub>🟢▲ +31%</sub> | – | 🟢 ▲ 0.2% | – | – |
+| 8 | ▼1 | **BE**<br><sub>Bloom Energy</sub> | 62<br><sub>🔴▼ -25%</sub> | – | 🟢 ▲ 18.1% | – | – |
+| 9 | 🆕 | **ET**<br><sub>Energy Transfer Partners</sub> | 59<br><sub>🔥 +44%</sub> | – | 🟢 ▲ 1.1% | – | – |
+| 10 | 🆕 | **MSFT**<br><sub>Microsoft</sub> | 58<br><sub>🔥 +241%</sub> | 🟢 65% bull | 🔴 ▼ 2.4% | 🛒 Dip buy | Small allocations flow into steady leaders. |
 
-<img src="assets/trend.svg?v=202612010405" alt="Retail sentiment trend over the last sessions" width="100%">
+<img src="assets/trend.svg?v=202612021204" alt="Retail sentiment trend over the last sessions" width="100%">
 
 <sub>Mentions: ApeWisdom (measured) · Prices: last session, Yahoo Finance · Mood: AI-scored from forum text</sub><br>
 <sub>Scanning 12 communities: r/wallstreetbets · r/stocks · r/investing · r/ValueInvesting · r/StockMarket · r/options · r/Superstonk · r/RobinHood · r/smallstreetbets · r/StocksAndTrading · r/Daytrading · r/pennystocks</sub>

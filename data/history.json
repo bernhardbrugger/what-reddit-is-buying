@@ -525,6 +525,74 @@
      "bullish_pct": 50
     }
    ]
+  },
+  {
+   "date": "2026-12-02",
+   "bullish_pct": 65,
+   "bearish_pct": 35,
+   "headline": "Retail builds positions across tech while momentum slows down",
+   "top": [
+    {
+     "ticker": "NVDA",
+     "rank": 1,
+     "mentions": 461,
+     "bullish_pct": 55
+    },
+    {
+     "ticker": "MRVL",
+     "rank": 2,
+     "mentions": 164,
+     "bullish_pct": 60
+    },
+    {
+     "ticker": "GOAT",
+     "rank": 3,
+     "mentions": 121,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "MU",
+     "rank": 4,
+     "mentions": 107,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "AMD",
+     "rank": 5,
+     "mentions": 72,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "SNDK",
+     "rank": 6,
+     "mentions": 64,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "DTE",
+     "rank": 7,
+     "mentions": 63,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "BE",
+     "rank": 8,
+     "mentions": 62,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "ET",
+     "rank": 9,
+     "mentions": 59,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "MSFT",
+     "rank": 10,
+     "mentions": 58,
+     "bullish_pct": 65
+    }
+   ]
   }
  ]
 }
