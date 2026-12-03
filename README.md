@@ -19,26 +19,26 @@
 ## Today's board
 
 <!-- RANKING:START -->
-<img src="assets/board.svg?v=202612021204" alt="Reddit sentiment board: Retail builds positions across tech while momentum slows down" width="100%">
+<img src="assets/board.svg?v=202612031601" alt="Reddit sentiment board: Retail sentiment stays cautious as option traders chase momentum." width="100%">
 
-<sub>Updated Wednesday, 02 Dec 2026 · 12:04 UTC</sub>
+<sub>Updated Thursday, 03 Dec 2026 · 16:01 UTC</sub>
 
-> **Dow Jones** 🟢 ▲ 0.22% · **S\&P 500** 🟢 ▲ 0.81% · **Nasdaq** 🟢 ▲ 1.31% · **Russell** 🟢 ▲ 0.54% · **VIX** 🔴 ▼ 10.70%
+> **Dow Jones** 🔴 ▼ 0.53% · **S\&P 500** 🔴 ▼ 0.27% · **Nasdaq** 🟢 ▲ 0.17% · **Russell** 🔴 ▼ 0.51% · **VIX** 🟢 ▲ 5.50%
 
 | # | Move | Ticker | Mentions 24h | Mood | Price | Theme | Signal |
 |--:|:-:|:--|--:|:--|--:|:--|:--|
-| 1 | – | **NVDA**<br><sub>NVIDIA</sub> | 461<br><sub>🔴▼ -17%</sub> | 🟢 55% bull | 🟢 ▲ 2.7% | 🚀 Momentum | Traders lock in gains after recent runs. |
-| 2 | 🆕 | **MRVL**<br><sub>Marvell Technology Group</sub> | 164<br><sub>🔥 +1540%</sub> | 🟢 60% bull | 🟢 ▲ 6.0% | 🏭 Sector | Focus shifts to names catching fresh attention. |
-| 3 | 🆕 | **GOAT**<br><sub>VanEck Vectors ETF Trust - VanEck Vectors Morningstar Global</sub> | 121 | – | – | – | – |
-| 4 | ▼2 | **MU**<br><sub>Micron Technology</sub> | 107<br><sub>🟢▲ +1%</sub> | – | 🟢 ▲ 6.0% | – | – |
-| 5 | 🆕 | **AMD**<br><sub>AMD</sub> | 72<br><sub>🔥 +80%</sub> | – | 🟢 ▲ 8.4% | – | – |
-| 6 | ▲3 | **SNDK**<br><sub>Sandisk</sub> | 64<br><sub>🟢▲ +28%</sub> | – | 🟢 ▲ 4.5% | – | – |
-| 7 | ▲3 | **DTE**<br><sub>DTE Energy</sub> | 63<br><sub>🟢▲ +31%</sub> | – | 🟢 ▲ 0.2% | – | – |
-| 8 | ▼1 | **BE**<br><sub>Bloom Energy</sub> | 62<br><sub>🔴▼ -25%</sub> | – | 🟢 ▲ 18.1% | – | – |
-| 9 | 🆕 | **ET**<br><sub>Energy Transfer Partners</sub> | 59<br><sub>🔥 +44%</sub> | – | 🟢 ▲ 1.1% | – | – |
-| 10 | 🆕 | **MSFT**<br><sub>Microsoft</sub> | 58<br><sub>🔥 +241%</sub> | 🟢 65% bull | 🔴 ▼ 2.4% | 🛒 Dip buy | Small allocations flow into steady leaders. |
+| 1 | – | **NVDA**<br><sub>NVIDIA</sub> | 564<br><sub>🟢▲ +24%</sub> | 🟢 75% bull | 🔴 ▼ 0.3% | 🚀 Momentum | Traders are aggressively chasing upside momentum with call options. |
+| 2 | 🆕 | **MSTR**<br><sub>MicroStrategy</sub> | 115<br><sub>🔥 +475%</sub> | – | 🔴 ▼ 11.8% | – | – |
+| 3 | ▲1 | **MU**<br><sub>Micron Technology</sub> | 100<br><sub>🔴▼ -28%</sub> | 🔴 45% bull | 🟢 ▲ 6.3% | 🚀 Momentum | Call buyers were caught off guard by sudden selling pressure. |
+| 4 | 🆕 | **CRM**<br><sub>Salesforce</sub> | 87 | – | 🔴 ▼ 9.1% | – | – |
+| 5 | 🆕 | **LAES**<br><sub>SEALSQ</sub> | 82<br><sub>🔥 +412%</sub> | – | 🟢 ▲ 32.9% | – | – |
+| 6 | 🆕 | **SNOW**<br><sub>Snowflake</sub> | 67 | – | 🔴 ▼ 5.7% | – | – |
+| 7 | – | **DTE**<br><sub>DTE Energy</sub> | 64<br><sub>🔴▼ -11%</sub> | – | 🔴 ▼ 0.9% | – | – |
+| 8 | ▼3 | **AMD**<br><sub>AMD</sub> | 60<br><sub>🔴▼ -19%</sub> | – | 🟢 ▲ 6.3% | – | – |
+| 9 | 🆕 | **GOOGL**<br><sub>Alphabet \(Google\)</sub> | 51<br><sub>🔴▼ -15%</sub> | – | 🔴 ▼ 0.1% | – | – |
+| 10 | 🆕 | **TSLA**<br><sub>Tesla</sub> | 44<br><sub>🔴▼ -8%</sub> | – | 🟢 ▲ 0.3% | – | – |
 
-<img src="assets/trend.svg?v=202612021204" alt="Retail sentiment trend over the last sessions" width="100%">
+<img src="assets/trend.svg?v=202612031601" alt="Retail sentiment trend over the last sessions" width="100%">
 
 <sub>Mentions: ApeWisdom (measured) · Prices: last session, Yahoo Finance · Mood: AI-scored from forum text</sub><br>
 <sub>Scanning 12 communities: r/wallstreetbets · r/stocks · r/investing · r/ValueInvesting · r/StockMarket · r/options · r/Superstonk · r/RobinHood · r/smallstreetbets · r/StocksAndTrading · r/Daytrading · r/pennystocks</sub>

@@ -593,6 +593,74 @@
      "bullish_pct": 65
     }
    ]
+  },
+  {
+   "date": "2026-12-03",
+   "bullish_pct": 54,
+   "bearish_pct": 46,
+   "headline": "Retail sentiment stays cautious as option traders chase momentum.",
+   "top": [
+    {
+     "ticker": "NVDA",
+     "rank": 1,
+     "mentions": 564,
+     "bullish_pct": 75
+    },
+    {
+     "ticker": "MSTR",
+     "rank": 2,
+     "mentions": 115,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "MU",
+     "rank": 3,
+     "mentions": 100,
+     "bullish_pct": 45
+    },
+    {
+     "ticker": "CRM",
+     "rank": 4,
+     "mentions": 87,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "LAES",
+     "rank": 5,
+     "mentions": 82,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "SNOW",
+     "rank": 6,
+     "mentions": 67,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "DTE",
+     "rank": 7,
+     "mentions": 64,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "AMD",
+     "rank": 8,
+     "mentions": 60,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "GOOGL",
+     "rank": 9,
+     "mentions": 51,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "TSLA",
+     "rank": 10,
+     "mentions": 44,
+     "bullish_pct": 50
+    }
+   ]
   }
  ]
 }
