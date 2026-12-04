@@ -661,6 +661,74 @@
      "bullish_pct": 50
     }
    ]
+  },
+  {
+   "date": "2026-12-04",
+   "bullish_pct": 35,
+   "bearish_pct": 65,
+   "headline": "retail sentiment cools as tech volatility sparks caution",
+   "top": [
+    {
+     "ticker": "NVDA",
+     "rank": 1,
+     "mentions": 847,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "SNDK",
+     "rank": 2,
+     "mentions": 145,
+     "bullish_pct": 65
+    },
+    {
+     "ticker": "MSTR",
+     "rank": 3,
+     "mentions": 129,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "AMD",
+     "rank": 4,
+     "mentions": 109,
+     "bullish_pct": 60
+    },
+    {
+     "ticker": "MU",
+     "rank": 5,
+     "mentions": 80,
+     "bullish_pct": 45
+    },
+    {
+     "ticker": "MSFT",
+     "rank": 6,
+     "mentions": 69,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "ORCL",
+     "rank": 7,
+     "mentions": 55,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "GOOG",
+     "rank": 8,
+     "mentions": 52,
+     "bullish_pct": 60
+    },
+    {
+     "ticker": "TSLA",
+     "rank": 9,
+     "mentions": 51,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "SOXL",
+     "rank": 10,
+     "mentions": 50,
+     "bullish_pct": 50
+    }
+   ]
   }
  ]
 }
