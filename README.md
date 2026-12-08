@@ -19,26 +19,26 @@
 ## Today's board
 
 <!-- RANKING:START -->
-<img src="assets/board.svg?v=202612042135" alt="Reddit sentiment board: retail sentiment cools as tech volatility sparks caution" width="100%">
+<img src="assets/board.svg?v=202612080308" alt="Reddit sentiment board: Retail traders hunt for dips as volatility climbs" width="100%">
 
-<sub>Updated Friday, 04 Dec 2026 · 21:35 UTC</sub>
+<sub>Updated Tuesday, 08 Dec 2026 · 03:08 UTC</sub>
 
-> **Dow Jones** 🔴 ▼ 0.77% · **S\&P 500** 🔴 ▼ 1.47% · **Nasdaq** 🔴 ▼ 2.37% · **Russell** 🔴 ▼ 0.21% · **VIX** 🟢 ▲ 17.39%
+> **Dow Jones** 🔴 ▼ 0.67% · **S\&P 500** 🔴 ▼ 1.02% · **Nasdaq** 🔴 ▼ 1.49% · **Russell** 🔴 ▼ 1.72% · **VIX** 🟢 ▲ 7.34%
 
 | # | Move | Ticker | Mentions 24h | Mood | Price | Theme | Signal |
 |--:|:-:|:--|--:|:--|--:|:--|:--|
-| 1 | – | **NVDA**<br><sub>NVIDIA</sub> | 847<br><sub>🟢▲ +14%</sub> | – | 🔴 ▼ 7.8% | – | – |
-| 2 | 🆕 | **SNDK**<br><sub>Sandisk</sub> | 145<br><sub>🔥 +196%</sub> | 🟢 65% bull | 🟢 ▲ 1.3% | 🛒 Dip buy | traders are accumulating late dip purchases. |
-| 3 | ▼1 | **MSTR**<br><sub>MicroStrategy</sub> | 129<br><sub>🔴▼ -12%</sub> | – | 🔴 ▼ 9.2% | – | – |
-| 4 | ▲4 | **AMD**<br><sub>AMD</sub> | 109<br><sub>🔥 +42%</sub> | 🟢 60% bull | 🔴 ▼ 8.0% | 🏭 Sector | retail is moving capital into chip names. |
-| 5 | ▼2 | **MU**<br><sub>Micron Technology</sub> | 80<br><sub>🔴▼ -17%</sub> | 🔴 45% bull | 🔴 ▼ 4.5% | 🚀 Momentum | call buyers were caught off guard by rapid moves. |
-| 6 | 🆕 | **MSFT**<br><sub>Microsoft</sub> | 69<br><sub>🔥 +130%</sub> | – | 🔴 ▼ 3.7% | – | – |
-| 7 | 🆕 | **ORCL**<br><sub>Oracle</sub> | 55 | – | 🔴 ▼ 9.4% | – | – |
-| 8 | 🆕 | **GOOG**<br><sub>Alphabet \(Google\)</sub> | 52<br><sub>🔥 +100%</sub> | 🟢 60% bull | 🔴 ▼ 2.1% | 🛒 Dip buy | traders are snapping up shares after the bell. |
-| 9 | ▲1 | **TSLA**<br><sub>Tesla</sub> | 51<br><sub>🟢▲ +9%</sub> | – | 🔴 ▼ 3.3% | – | – |
-| 10 | 🆕 | **SOXL**<br><sub>Direxion Shares ETF Trust - Direxion Daily Semiconductor Bul</sub> | 50<br><sub>🔥 +79%</sub> | – | 🔴 ▼ 19.8% | – | – |
+| 1 | – | **NVDA**<br><sub>NVIDIA</sub> | 1,218<br><sub>🔥 +298%</sub> | 🟢 60% bull | 🔴 ▼ 5.7% | 🛒 Dip buy | Traders are looking to average down on weakness. |
+| 2 | ▲7 | **TSLA**<br><sub>Tesla</sub> | 218 | – | 🔴 ▼ 10.4% | – | – |
+| 3 | ▲2 | **MU**<br><sub>Micron Technology</sub> | 87<br><sub>🔥 +190%</sub> | – | 🔴 ▼ 6.7% | – | – |
+| 4 | 🆕 | **SPCX**<br><sub>SpaceX</sub> | 85 | – | 🔴 ▼ 2.9% | – | – |
+| 5 | ▼2 | **MSTR**<br><sub>MicroStrategy</sub> | 77<br><sub>🔥 +83%</sub> | – | 🟢 ▲ 1.0% | – | – |
+| 6 | ▼2 | **AMD**<br><sub>AMD</sub> | 66<br><sub>🔥 +154%</sub> | – | 🔴 ▼ 5.0% | – | – |
+| 7 | 🆕 | **ET**<br><sub>Energy Transfer Partners</sub> | 47<br><sub>🔥 +57%</sub> | – | 🔴 ▼ 1.7% | – | – |
+| 8 | 🆕 | **DTE**<br><sub>DTE Energy</sub> | 46<br><sub>🔥 +84%</sub> | – | ⚪ ▬ 0.0% | – | – |
+| 9 | ▼7 | **SNDK**<br><sub>Sandisk</sub> | 45<br><sub>🔥 +275%</sub> | – | 🔴 ▼ 11.4% | – | – |
+| 10 | 🆕 | **META**<br><sub>Meta Platforms \(Facebook\)</sub> | 44 | – | 🟢 ▲ 4.0% | – | – |
 
-<img src="assets/trend.svg?v=202612042135" alt="Retail sentiment trend over the last sessions" width="100%">
+<img src="assets/trend.svg?v=202612080308" alt="Retail sentiment trend over the last sessions" width="100%">
 
 <sub>Mentions: ApeWisdom (measured) · Prices: last session, Yahoo Finance · Mood: AI-scored from forum text</sub><br>
 <sub>Scanning 12 communities: r/wallstreetbets · r/stocks · r/investing · r/ValueInvesting · r/StockMarket · r/options · r/Superstonk · r/RobinHood · r/smallstreetbets · r/StocksAndTrading · r/Daytrading · r/pennystocks</sub>

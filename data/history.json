@@ -729,6 +729,74 @@
      "bullish_pct": 50
     }
    ]
+  },
+  {
+   "date": "2026-12-08",
+   "bullish_pct": 42,
+   "bearish_pct": 48,
+   "headline": "Retail traders hunt for dips as volatility climbs",
+   "top": [
+    {
+     "ticker": "NVDA",
+     "rank": 1,
+     "mentions": 1218,
+     "bullish_pct": 60
+    },
+    {
+     "ticker": "TSLA",
+     "rank": 2,
+     "mentions": 218,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "MU",
+     "rank": 3,
+     "mentions": 87,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "SPCX",
+     "rank": 4,
+     "mentions": 85,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "MSTR",
+     "rank": 5,
+     "mentions": 77,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "AMD",
+     "rank": 6,
+     "mentions": 66,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "ET",
+     "rank": 7,
+     "mentions": 47,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "DTE",
+     "rank": 8,
+     "mentions": 46,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "SNDK",
+     "rank": 9,
+     "mentions": 45,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "META",
+     "rank": 10,
+     "mentions": 44,
+     "bullish_pct": 50
+    }
+   ]
   }
  ]
 }
