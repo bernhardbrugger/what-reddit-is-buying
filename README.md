@@ -19,26 +19,26 @@
 ## Today's board
 
 <!-- RANKING:START -->
-<img src="assets/board.svg?v=202612080308" alt="Reddit sentiment board: Retail traders hunt for dips as volatility climbs" width="100%">
+<img src="assets/board.svg?v=202612090015" alt="Reddit sentiment board: Retail traders cautiously build calls on broad market dips" width="100%">
 
-<sub>Updated Tuesday, 08 Dec 2026 · 03:08 UTC</sub>
+<sub>Updated Wednesday, 09 Dec 2026 · 00:15 UTC</sub>
 
-> **Dow Jones** 🔴 ▼ 0.67% · **S\&P 500** 🔴 ▼ 1.02% · **Nasdaq** 🔴 ▼ 1.49% · **Russell** 🔴 ▼ 1.72% · **VIX** 🟢 ▲ 7.34%
+> **Dow Jones** 🟢 ▲ 0.63% · **S\&P 500** 🟢 ▲ 0.48% · **Nasdaq** 🟢 ▲ 0.84% · **Russell** 🔴 ▼ 0.32% · **VIX** 🔴 ▼ 6.15%
 
 | # | Move | Ticker | Mentions 24h | Mood | Price | Theme | Signal |
 |--:|:-:|:--|--:|:--|--:|:--|:--|
-| 1 | – | **NVDA**<br><sub>NVIDIA</sub> | 1,218<br><sub>🔥 +298%</sub> | 🟢 60% bull | 🔴 ▼ 5.7% | 🛒 Dip buy | Traders are looking to average down on weakness. |
-| 2 | ▲7 | **TSLA**<br><sub>Tesla</sub> | 218 | – | 🔴 ▼ 10.4% | – | – |
-| 3 | ▲2 | **MU**<br><sub>Micron Technology</sub> | 87<br><sub>🔥 +190%</sub> | – | 🔴 ▼ 6.7% | – | – |
-| 4 | 🆕 | **SPCX**<br><sub>SpaceX</sub> | 85 | – | 🔴 ▼ 2.9% | – | – |
-| 5 | ▼2 | **MSTR**<br><sub>MicroStrategy</sub> | 77<br><sub>🔥 +83%</sub> | – | 🟢 ▲ 1.0% | – | – |
-| 6 | ▼2 | **AMD**<br><sub>AMD</sub> | 66<br><sub>🔥 +154%</sub> | – | 🔴 ▼ 5.0% | – | – |
-| 7 | 🆕 | **ET**<br><sub>Energy Transfer Partners</sub> | 47<br><sub>🔥 +57%</sub> | – | 🔴 ▼ 1.7% | – | – |
-| 8 | 🆕 | **DTE**<br><sub>DTE Energy</sub> | 46<br><sub>🔥 +84%</sub> | – | ⚪ ▬ 0.0% | – | – |
-| 9 | ▼7 | **SNDK**<br><sub>Sandisk</sub> | 45<br><sub>🔥 +275%</sub> | – | 🔴 ▼ 11.4% | – | – |
-| 10 | 🆕 | **META**<br><sub>Meta Platforms \(Facebook\)</sub> | 44 | – | 🟢 ▲ 4.0% | – | – |
+| 1 | – | **NVDA**<br><sub>NVIDIA</sub> | 875<br><sub>🔴▼ -28%</sub> | 🟢 65% bull | 🔴 ▼ 0.8% | 🛒 Dip buy | Traders keep adding call options on every market dip |
+| 2 | 🆕 | **LULU**<br><sub>lululemon athletica</sub> | 87<br><sub>🔥 +358%</sub> | – | 🔴 ▼ 0.8% | – | – |
+| 3 | – | **MU**<br><sub>Micron Technology</sub> | 79<br><sub>🔴▼ -17%</sub> | 🟢 70% bull | 🔴 ▼ 1.9% | 🚀 Momentum | Speculative buyers are loading long calls |
+| 4 | ▲2 | **AMD**<br><sub>AMD</sub> | 74<br><sub>🟢▲ +17%</sub> | – | 🔴 ▼ 2.3% | – | – |
+| 5 | 🆕 | **MSFT**<br><sub>Microsoft</sub> | 61<br><sub>🔥 +135%</sub> | – | 🟢 ▲ 4.0% | – | – |
+| 6 | ▼4 | **TSLA**<br><sub>Tesla</sub> | 61<br><sub>🔴▼ -71%</sub> | – | 🔴 ▼ 0.9% | – | – |
+| 7 | ▲1 | **DTE**<br><sub>DTE Energy</sub> | 50<br><sub>🟢▲ +32%</sub> | – | 🔴 ▼ 1.0% | – | – |
+| 8 | 🆕 | **PWC**<br><sub>Invesco Capital Management LLC - Invesco Dynamic Market ETF</sub> | 50<br><sub>🔥 +317%</sub> | – | – | – | – |
+| 9 | ▼2 | **ET**<br><sub>Energy Transfer Partners</sub> | 48<br><sub>🟢▲ +2%</sub> | – | 🟢 ▲ 0.8% | – | – |
+| 10 | ▼5 | **MSTR**<br><sub>MicroStrategy</sub> | 48<br><sub>🔴▼ -42%</sub> | – | 🔴 ▼ 1.0% | – | – |
 
-<img src="assets/trend.svg?v=202612080308" alt="Retail sentiment trend over the last sessions" width="100%">
+<img src="assets/trend.svg?v=202612090015" alt="Retail sentiment trend over the last sessions" width="100%">
 
 <sub>Mentions: ApeWisdom (measured) · Prices: last session, Yahoo Finance · Mood: AI-scored from forum text</sub><br>
 <sub>Scanning 12 communities: r/wallstreetbets · r/stocks · r/investing · r/ValueInvesting · r/StockMarket · r/options · r/Superstonk · r/RobinHood · r/smallstreetbets · r/StocksAndTrading · r/Daytrading · r/pennystocks</sub>

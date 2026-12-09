@@ -797,6 +797,74 @@
      "bullish_pct": 50
     }
    ]
+  },
+  {
+   "date": "2026-12-09",
+   "bullish_pct": 58,
+   "bearish_pct": 42,
+   "headline": "Retail traders cautiously build calls on broad market dips",
+   "top": [
+    {
+     "ticker": "NVDA",
+     "rank": 1,
+     "mentions": 875,
+     "bullish_pct": 65
+    },
+    {
+     "ticker": "LULU",
+     "rank": 2,
+     "mentions": 87,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "MU",
+     "rank": 3,
+     "mentions": 79,
+     "bullish_pct": 70
+    },
+    {
+     "ticker": "AMD",
+     "rank": 4,
+     "mentions": 74,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "MSFT",
+     "rank": 5,
+     "mentions": 61,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "TSLA",
+     "rank": 6,
+     "mentions": 61,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "DTE",
+     "rank": 7,
+     "mentions": 50,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "PWC",
+     "rank": 8,
+     "mentions": 50,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "ET",
+     "rank": 9,
+     "mentions": 48,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "MSTR",
+     "rank": 10,
+     "mentions": 48,
+     "bullish_pct": 50
+    }
+   ]
   }
  ]
 }
