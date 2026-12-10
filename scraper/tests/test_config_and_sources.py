@@ -107,7 +107,7 @@ def test_ticker_pulse_targets_the_measured_tickers():
     cfg = cfgmod.load_config(REPO / "config.toml")
     pulse = next(s for s in sources.build_searches(cfg, TICKERS) if s["label"] == "Ticker pulse")
     query = pulse["params"]["q"]
-    assert pulse["params"]["period_unit"] == "d" and query.startswith("site:reddit.com (")
+    assert pulse["params"]["engine"] == "google" and query.startswith("site:reddit.com (")
     for symbol in ("NVDA", "AMD", "NBIS", "MSFT", "TSLA"):
         assert f'"{symbol}"' in query
     for left_out in ('"HR"', '"MU"', '"DTE"'):  # two-letter tickers match ordinary words; only the top 5 are used
@@ -119,7 +119,7 @@ def test_ticker_pulse_targets_the_measured_tickers():
 def test_optional_searches_can_be_switched_off():
     cfg = cfgmod.Config.model_validate(base(daily_threads=False, market_data=False, extra_sites=["stocktwits.com"]))
     searches = sources.build_searches(cfg)
-    assert [s["params"]["engine"] for s in searches] == ["google_forums", "google_forums"]
+    assert [s["params"]["engine"] for s in searches] == ["google", "google"]
     assert "site:stocktwits.com" in searches[1]["params"]["q"]
 
 
@@ -162,10 +162,8 @@ def test_partial_failure_is_tolerated_and_empty_search_is_retried_wider(monkeypa
     )
     assert len(client.calls) == 5
     pulse, retry = client.calls[2], client.calls[3]
-    assert pulse["q"] == retry["q"] and pulse["period_value"] == 1
-    # Google Forums itself can be empty for every query, so the retry goes to the regular engine.
-    assert pulse["engine"] == "google_forums" and retry["engine"] == "google"
-    assert retry["tbs"] == f"qdr:d{sources.WIDE_DAYS}" and "period_value" not in retry
+    assert pulse["q"] == retry["q"] and pulse["engine"] == retry["engine"] == "google"
+    assert pulse["tbs"] == f"qdr:d{sources.FORUM_DAYS}" and retry["tbs"] == "qdr:w"
     assert "abcdef0123456789" not in raw and "no data available" in raw
 
 
@@ -177,6 +175,22 @@ def test_retries_never_exceed_the_search_budget(monkeypatch):
     with pytest.raises(RuntimeError):  # nothing usable came back
         sources.fetch_serpapi_data("dummy-key", cfg, TICKERS)
     assert len(client.calls) == 4
+
+
+def test_forum_searches_skip_the_google_forums_engine():
+    # From 24 Nov 2026 Google Forums answered "Fully empty" to the community searches in every run;
+    # asking it first spent half the credits and starved the ticker pulse of its retry.
+    cfg = cfgmod.load_config(REPO / "config.toml")
+    forum = [s["params"] for s in sources.build_searches(cfg, TICKERS) if s["kind"] == "forum"]
+    assert len(forum) == 3
+    assert all(p["engine"] == "google" and p["tbs"] == f"qdr:d{sources.FORUM_DAYS}" for p in forum)
+
+
+def test_retry_widens_once_and_stops():
+    week = sources._widened(sources._forum_params("site:reddit.com (\"NVDA\")"))
+    assert week is not None and week["tbs"] == "qdr:w"
+    assert sources._widened(week) is None
+    assert sources._widened({"engine": "google_finance_markets", "trend": "indexes"}) is None
 
 
 def test_non_empty_searches_are_not_retried(monkeypatch):

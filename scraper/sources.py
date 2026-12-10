@@ -20,6 +20,20 @@ def _keyword_clause(keywords: list[str]) -> str:
     return "(" + " OR ".join(f'"{k}"' for k in keywords) + ")"
 
 
+FORUM_DAYS = 3
+
+
+def _forum_params(query: str) -> dict[str, Any]:
+    """Forum text comes from the regular Google engine over the last FORUM_DAYS days.
+
+    The dedicated Google Forums engine (one-day window) answered "Fully empty" to both community
+    searches in all 12 runs from 24 Nov to 10 Dec 2026, while the same queries on the regular engine
+    over three days returned results. Asking it first spent half of each run's credits and left no
+    budget to retry the ticker pulse, which stayed empty in 11 of those 12 runs.
+    """
+    return {"engine": "google", "q": query, "tbs": f"qdr:d{FORUM_DAYS}", "hl": "en", "gl": "us"}
+
+
 def build_searches(cfg: Config, tickers: list[str] | None = None) -> list[dict[str, Any]]:
     """Turn the config into the exact list of SerpAPI searches for this run.
 
@@ -36,14 +50,7 @@ def build_searches(cfg: Config, tickers: list[str] | None = None) -> list[dict[s
             {
                 "label": f"Reddit communities {number}/{len(groups)}",
                 "kind": "forum",
-                "params": {
-                    "engine": "google_forums",
-                    "q": f"{sites} {keywords}",
-                    "period_unit": "d",
-                    "period_value": 1,
-                    "hl": "en",
-                    "gl": "us",
-                },
+                "params": _forum_params(f"{sites} {keywords}"),
             }
         )
 
@@ -52,14 +59,7 @@ def build_searches(cfg: Config, tickers: list[str] | None = None) -> list[dict[s
             {
                 "label": f"Forum {domain}",
                 "kind": "forum",
-                "params": {
-                    "engine": "google_forums",
-                    "q": f"site:{domain} {keywords}",
-                    "period_unit": "d",
-                    "period_value": 1,
-                    "hl": "en",
-                    "gl": "us",
-                },
+                "params": _forum_params(f"site:{domain} {keywords}"),
             }
         )
 
@@ -71,14 +71,7 @@ def build_searches(cfg: Config, tickers: list[str] | None = None) -> list[dict[s
             {
                 "label": "Ticker pulse",
                 "kind": "forum",
-                "params": {
-                    "engine": "google_forums",
-                    "q": f"site:reddit.com ({names})",  # kept short: long OR-queries come back empty
-                    "period_unit": "d",
-                    "period_value": 1,
-                    "hl": "en",
-                    "gl": "us",
-                },
+                "params": _forum_params(f"site:reddit.com ({names})"),  # kept short: long OR-queries come back empty
             }
         )
 
@@ -171,9 +164,6 @@ def extract_market(response: dict[str, Any]) -> tuple[str, list[IndexQuote]]:
     return "\n".join(lines), quotes
 
 
-WIDE_DAYS = 3
-
-
 def _diagnose(response: dict[str, Any]) -> str:
     """Why was a search empty? Only harmless metadata, never the request."""
     info = response.get("search_information")
@@ -182,15 +172,8 @@ def _diagnose(response: dict[str, Any]) -> str:
 
 
 def _widened(params: dict[str, Any]) -> dict[str, Any] | None:
-    """A second attempt for a search that came back empty.
-
-    An empty Google Forums search is retried on the regular Google engine over a longer window:
-    on 17 and 19 Nov 2026 Google Forums answered "Fully empty" for every query, and the same
-    engine with a wider window stayed empty too, so only a different engine helps there.
-    """
-    if params.get("engine") == "google_forums" and params.get("period_value") == 1:
-        return {"engine": "google", "q": params["q"], "tbs": f"qdr:d{WIDE_DAYS}", "hl": params.get("hl", "en"), "gl": params.get("gl", "us")}
-    if params.get("engine") == "google" and params.get("tbs") == "qdr:d":
+    """A second attempt for a search that came back empty: the same query over the past week."""
+    if params.get("engine") == "google" and params.get("tbs") in ("qdr:d", f"qdr:d{FORUM_DAYS}"):
         return {**params, "tbs": "qdr:w"}
     return None
 
