@@ -933,6 +933,74 @@
      "bullish_pct": 50
     }
    ]
+  },
+  {
+   "date": "2026-12-11",
+   "bullish_pct": 42,
+   "bearish_pct": 58,
+   "headline": "Retail traders try to buy the dip as broader selloff intensifies.",
+   "top": [
+    {
+     "ticker": "NVDA",
+     "rank": 1,
+     "mentions": 1072,
+     "bullish_pct": 65
+    },
+    {
+     "ticker": "MU",
+     "rank": 2,
+     "mentions": 138,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "GME",
+     "rank": 3,
+     "mentions": 93,
+     "bullish_pct": 35
+    },
+    {
+     "ticker": "AVGO",
+     "rank": 4,
+     "mentions": 77,
+     "bullish_pct": 75
+    },
+    {
+     "ticker": "AMD",
+     "rank": 5,
+     "mentions": 77,
+     "bullish_pct": 60
+    },
+    {
+     "ticker": "DTE",
+     "rank": 6,
+     "mentions": 72,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "TSLA",
+     "rank": 7,
+     "mentions": 61,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "GOOG",
+     "rank": 8,
+     "mentions": 60,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "SPCX",
+     "rank": 9,
+     "mentions": 58,
+     "bullish_pct": 20
+    },
+    {
+     "ticker": "GOOGL",
+     "rank": 10,
+     "mentions": 49,
+     "bullish_pct": 50
+    }
+   ]
   }
  ]
 }
