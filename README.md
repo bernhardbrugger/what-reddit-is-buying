@@ -19,26 +19,26 @@
 ## Today's board
 
 <!-- RANKING:START -->
-<img src="assets/board.svg?v=202612120642" alt="Reddit sentiment board: Retail traders step in to buy tech dips despite market noise" width="100%">
+<img src="assets/board.svg?v=202612151057" alt="Reddit sentiment board: Retail traders pile into downside puts as sentiment cools." width="100%">
 
-<sub>Updated Saturday, 12 Dec 2026 · 06:42 UTC</sub>
+<sub>Updated Tuesday, 15 Dec 2026 · 10:57 UTC</sub>
 
-> **Dow Jones** 🔴 ▼ 0.31% · **S\&P 500** 🟢 ▲ 0.28% · **Nasdaq** 🟢 ▲ 1.09% · **Russell** 🔴 ▼ 0.26% · **VIX** 🔴 ▼ 11.36%
+> **Dow Jones** 🔴 ▼ 1.01% · **S\&P 500** 🔴 ▼ 1.15% · **Nasdaq** 🔴 ▼ 1.18% · **Russell** 🔴 ▼ 0.97% · **VIX** 🟢 ▲ 3.66%
 
 | # | Move | Ticker | Mentions 24h | Mood | Price | Theme | Signal |
 |--:|:-:|:--|--:|:--|--:|:--|:--|
-| 1 | – | **NVDA**<br><sub>NVIDIA</sub> | 586<br><sub>🔴▼ -45%</sub> | 🟢 60% bull | 🟢 ▲ 1.6% | 🛒 Dip buy | Retail is aggressively stepping in to buy the recent slide. |
-| 2 | ▲6 | **GOOG**<br><sub>Alphabet \(Google\)</sub> | 146<br><sub>🔥 +143%</sub> | 🟢 65% bull | 🔴 ▼ 1.3% | 🛒 Dip buy | Value hunters are accumulating after prolonged weakness. |
-| 3 | ▼1 | **MU**<br><sub>Micron Technology</sub> | 121<br><sub>🔴▼ -12%</sub> | – | 🟢 ▲ 6.6% | – | – |
-| 4 | ▲6 | **GOOGL**<br><sub>Alphabet \(Google\)</sub> | 78<br><sub>🔥 +59%</sub> | 🟢 60% bull | 🔴 ▼ 1.2% | 🛒 Dip buy | Small accounts are adding exposure on recent weakness. |
-| 5 | ▲1 | **DTE**<br><sub>DTE Energy</sub> | 56<br><sub>🔴▼ -24%</sub> | – | 🔴 ▼ 2.6% | – | – |
-| 6 | ▼1 | **AMD**<br><sub>AMD</sub> | 49<br><sub>🔴▼ -36%</sub> | 🔴 45% bull | 🟢 ▲ 3.1% | 🏭 Sector | Retail remains conflicted as sector weakness spreads. |
-| 7 | 🆕 | **MSTR**<br><sub>MicroStrategy</sub> | 44<br><sub>🔥 +110%</sub> | – | 🔴 ▼ 6.5% | – | – |
-| 8 | ▼5 | **GME**<br><sub>GameStop</sub> | 43<br><sub>🔴▼ -53%</sub> | 🟢 75% bull | 🔴 ▼ 17.6% | 🔥 Squeeze | Retail option traders are aggressively loading upside calls. |
-| 9 | 🆕 | **MSFT**<br><sub>Microsoft</sub> | 43<br><sub>🟢▲ +5%</sub> | 🔴 45% bull | 🔴 ▼ 0.4% | 🏭 Sector | Traders are holding existing positions despite recent pressure. |
-| 10 | ▼6 | **AVGO**<br><sub>Broadcom</sub> | 41<br><sub>🔴▼ -47%</sub> | 🟢 65% bull | 🟢 ▲ 8.7% | 🏭 Sector | Capital is rotating into alternative semiconductor exposure. |
+| 1 | – | **NVDA**<br><sub>NVIDIA</sub> | 607<br><sub>🔥 +143%</sub> | ⚪ 52% bull | 🔴 ▼ 3.1% | 🛒 Dip buy | Retail is split between chasing the dip and hedging downside risk. |
+| 2 | 🆕 | **ORCL**<br><sub>Oracle</sub> | 376<br><sub>🔥 +1780%</sub> | 🟢 55% bull | 🟢 ▲ 1.5% | 📊 Earnings | Traders are loading calls ahead of the volatility event. |
+| 3 | – | **MU**<br><sub>Micron Technology</sub> | 178<br><sub>🔥 +249%</sub> | – | 🔴 ▼ 2.3% | – | – |
+| 4 | ▲1 | **DTE**<br><sub>DTE Energy</sub> | 71<br><sub>🔥 +223%</sub> | – | 🟢 ▲ 1.2% | – | – |
+| 5 | 🆕 | **TSLA**<br><sub>Tesla</sub> | 61<br><sub>🔥 +510%</sub> | – | 🟢 ▲ 3.8% | – | – |
+| 6 | 🆕 | **ET**<br><sub>Energy Transfer Partners</sub> | 47 | – | 🟢 ▲ 0.1% | – | – |
+| 7 | ▼1 | **AMD**<br><sub>AMD</sub> | 44<br><sub>🔥 +69%</sub> | 🔴 42% bull | 🔴 ▼ 2.8% | 🏭 Sector | Traders are rotating out as upside momentum stalls. |
+| 8 | ▼1 | **MSTR**<br><sub>MicroStrategy</sub> | 43<br><sub>🔥 +153%</sub> | – | 🔴 ▼ 1.8% | – | – |
+| 9 | 🆕 | **SPCX**<br><sub>SpaceX</sub> | 38<br><sub>🔥 +153%</sub> | – | 🟢 ▲ 1.5% | – | – |
+| 10 | ▼1 | **MSFT**<br><sub>Microsoft</sub> | 37 | – | 🔴 ▼ 2.7% | – | – |
 
-<img src="assets/trend.svg?v=202612120642" alt="Retail sentiment trend over the last sessions" width="100%">
+<img src="assets/trend.svg?v=202612151057" alt="Retail sentiment trend over the last sessions" width="100%">
 
 <sub>Mentions: ApeWisdom (measured) · Prices: last session, Yahoo Finance · Mood: AI-scored from forum text</sub><br>
 <sub>Scanning 12 communities: r/wallstreetbets · r/stocks · r/investing · r/ValueInvesting · r/StockMarket · r/options · r/Superstonk · r/RobinHood · r/smallstreetbets · r/StocksAndTrading · r/Daytrading · r/pennystocks</sub>

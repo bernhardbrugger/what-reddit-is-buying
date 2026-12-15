@@ -1069,6 +1069,74 @@
      "bullish_pct": 65
     }
    ]
+  },
+  {
+   "date": "2026-12-15",
+   "bullish_pct": 42,
+   "bearish_pct": 58,
+   "headline": "Retail traders pile into downside puts as sentiment cools.",
+   "top": [
+    {
+     "ticker": "NVDA",
+     "rank": 1,
+     "mentions": 607,
+     "bullish_pct": 52
+    },
+    {
+     "ticker": "ORCL",
+     "rank": 2,
+     "mentions": 376,
+     "bullish_pct": 55
+    },
+    {
+     "ticker": "MU",
+     "rank": 3,
+     "mentions": 178,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "DTE",
+     "rank": 4,
+     "mentions": 71,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "TSLA",
+     "rank": 5,
+     "mentions": 61,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "ET",
+     "rank": 6,
+     "mentions": 47,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "AMD",
+     "rank": 7,
+     "mentions": 44,
+     "bullish_pct": 42
+    },
+    {
+     "ticker": "MSTR",
+     "rank": 8,
+     "mentions": 43,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "SPCX",
+     "rank": 9,
+     "mentions": 38,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "MSFT",
+     "rank": 10,
+     "mentions": 37,
+     "bullish_pct": 50
+    }
+   ]
   }
  ]
 }
