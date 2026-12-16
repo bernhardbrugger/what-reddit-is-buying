@@ -1137,6 +1137,74 @@
      "bullish_pct": 50
     }
    ]
+  },
+  {
+   "date": "2026-12-16",
+   "bullish_pct": 35,
+   "bearish_pct": 65,
+   "headline": "Retail sentiment turns cautious as traders load up on puts",
+   "top": [
+    {
+     "ticker": "NVDA",
+     "rank": 1,
+     "mentions": 1109,
+     "bullish_pct": 42
+    },
+    {
+     "ticker": "ORCL",
+     "rank": 2,
+     "mentions": 150,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "MU",
+     "rank": 3,
+     "mentions": 144,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "AMD",
+     "rank": 4,
+     "mentions": 90,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "GOOG",
+     "rank": 5,
+     "mentions": 82,
+     "bullish_pct": 55
+    },
+    {
+     "ticker": "TSLA",
+     "rank": 6,
+     "mentions": 75,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "SPCX",
+     "rank": 7,
+     "mentions": 72,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "DTE",
+     "rank": 8,
+     "mentions": 64,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "GOOGL",
+     "rank": 9,
+     "mentions": 61,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "MSFT",
+     "rank": 10,
+     "mentions": 55,
+     "bullish_pct": 50
+    }
+   ]
   }
  ]
 }
