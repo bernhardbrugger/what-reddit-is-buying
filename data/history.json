@@ -1140,68 +1140,68 @@
   },
   {
    "date": "2026-12-16",
-   "bullish_pct": 35,
-   "bearish_pct": 65,
-   "headline": "Retail sentiment turns cautious as traders load up on puts",
+   "bullish_pct": 55,
+   "bearish_pct": 40,
+   "headline": "Retail traders test the waters on tech dips despite growing caution.",
    "top": [
     {
      "ticker": "NVDA",
      "rank": 1,
-     "mentions": 1109,
-     "bullish_pct": 42
-    },
-    {
-     "ticker": "ORCL",
-     "rank": 2,
-     "mentions": 150,
-     "bullish_pct": 50
+     "mentions": 982,
+     "bullish_pct": 60
     },
     {
      "ticker": "MU",
-     "rank": 3,
-     "mentions": 144,
+     "rank": 2,
+     "mentions": 278,
      "bullish_pct": 50
     },
     {
      "ticker": "AMD",
-     "rank": 4,
-     "mentions": 90,
-     "bullish_pct": 50
+     "rank": 3,
+     "mentions": 117,
+     "bullish_pct": 45
     },
     {
      "ticker": "GOOG",
-     "rank": 5,
+     "rank": 4,
      "mentions": 82,
      "bullish_pct": 55
     },
     {
-     "ticker": "TSLA",
-     "rank": 6,
-     "mentions": 75,
-     "bullish_pct": 50
-    },
-    {
-     "ticker": "SPCX",
-     "rank": 7,
-     "mentions": 72,
+     "ticker": "MSTR",
+     "rank": 5,
+     "mentions": 70,
      "bullish_pct": 50
     },
     {
      "ticker": "DTE",
-     "rank": 8,
-     "mentions": 64,
+     "rank": 6,
+     "mentions": 63,
      "bullish_pct": 50
     },
     {
      "ticker": "GOOGL",
+     "rank": 7,
+     "mentions": 62,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "SPCX",
+     "rank": 8,
+     "mentions": 46,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "ET",
      "rank": 9,
-     "mentions": 61,
+     "mentions": 45,
      "bullish_pct": 50
     },
     {
      "ticker": "MSFT",
      "rank": 10,
-     "mentions": 55,
+     "mentions": 40,
      "bullish_pct": 50
     }
    ]
