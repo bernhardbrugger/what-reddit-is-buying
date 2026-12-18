@@ -19,24 +19,24 @@
 ## Today's board
 
 <!-- RANKING:START -->
-<img src="assets/board.svg?v=202612171837" alt="Reddit sentiment board: Retail buys the dip while selectively loading earnings calls" width="100%">
+<img src="assets/board.svg?v=202612181819" alt="Reddit sentiment board: Retail chases the tech rebound as option activity surges." width="100%">
 
-<sub>Updated Thursday, 17 Dec 2026 · 18:37 UTC</sub>
+<sub>Updated Friday, 18 Dec 2026 · 18:19 UTC</sub>
 
 | # | Move | Ticker | Mentions 24h | Mood | Price | Theme | Signal |
 |--:|:-:|:--|--:|:--|--:|:--|:--|
-| 1 | – | **NVDA**<br><sub>NVIDIA</sub> | 895<br><sub>🔴▼ -15%</sub> | 🟢 58% bull | 🟢 ▲ 11.7% | 🛒 Dip buy | Retail is stepping in to scoop up shares on the sharp decline. |
-| 2 | – | **MU**<br><sub>Micron Technology</sub> | 392<br><sub>🔥 +77%</sub> | 🟢 62% bull | 🟢 ▲ 4.3% | 📊 Earnings | Traders are loading upside contracts ahead of quarterly results. |
-| 3 | – | **AMD**<br><sub>AMD</sub> | 113<br><sub>🟢▲ +6%</sub> | ⚪ 48% bull | 🟢 ▲ 10.2% | 🏭 Sector | Retail remains divided as traders debate relative momentum. |
-| 4 | ▲2 | **DTE**<br><sub>DTE Energy</sub> | 70<br><sub>🟢▲ +23%</sub> | – | 🟢 ▲ 1.0% | – | – |
-| 5 | 🆕 | **MRNA**<br><sub>Moderna</sub> | 66 | – | 🟢 ▲ 19.7% | – | – |
-| 6 | ▲3 | **ET**<br><sub>Energy Transfer Partners</sub> | 53<br><sub>🟢▲ +6%</sub> | – | 🟢 ▲ 1.1% | – | – |
-| 7 | 🆕 | **SOXL**<br><sub>Direxion Shares ETF Trust - Direxion Daily Semiconductor Bul</sub> | 47<br><sub>🟢▲ +7%</sub> | – | 🟢 ▲ 23.0% | – | – |
-| 8 | ▼4 | **GOOG**<br><sub>Alphabet \(Google\)</sub> | 43<br><sub>🔴▼ -57%</sub> | – | 🟢 ▲ 5.1% | – | – |
-| 9 | 🆕 | **NBIS**<br><sub>Nebius Group</sub> | 38<br><sub>🔥 +111%</sub> | – | 🟢 ▲ 9.2% | – | – |
-| 10 | ▼5 | **MSTR**<br><sub>MicroStrategy</sub> | 34<br><sub>🔴▼ -50%</sub> | – | 🟢 ▲ 10.2% | – | – |
+| 1 | ▲1 | **MU**<br><sub>Micron Technology</sub> | 1,274<br><sub>🔥 +247%</sub> | 🟢 65% bull | 🔴 ▼ 6.6% | 🛒 Dip buy | Retail is aggressively buying the memory market dip. |
+| 2 | ▼1 | **NVDA**<br><sub>NVIDIA</sub> | 449<br><sub>🔴▼ -49%</sub> | 🟢 58% bull | 🟢 ▲ 1.1% | 🛒 Dip buy | Bulls are loading calls to play a potential rebound. |
+| 3 | – | **AMD**<br><sub>AMD</sub> | 76<br><sub>🔴▼ -23%</sub> | ⚪ 50% bull | 🟢 ▲ 1.0% | 🏭 Sector | Traders hold positions while watching sector peers. |
+| 4 | 🆕 | **SNDK**<br><sub>Sandisk</sub> | 74<br><sub>🔥 +139%</sub> | 🟢 60% bull | 🔴 ▼ 7.8% | 🚀 Momentum | Retail buyers chase upside momentum across memory. |
+| 5 | ▼1 | **DTE**<br><sub>DTE Energy</sub> | 64<br><sub>🔴▼ -2%</sub> | – | 🟢 ▲ 0.4% | – | – |
+| 6 | 🆕 | **TSLA**<br><sub>Tesla</sub> | 42<br><sub>🔥 +282%</sub> | – | 🟢 ▲ 3.7% | – | – |
+| 7 | 🆕 | **NKE**<br><sub>Nike</sub> | 41 | – | 🔴 ▼ 4.8% | – | – |
+| 8 | 🆕 | **GOOGL**<br><sub>Alphabet \(Google\)</sub> | 40<br><sub>🟢▲ +25%</sub> | – | 🟢 ▲ 0.8% | – | – |
+| 9 | 🆕 | **BB**<br><sub>BlackBerry</sub> | 39 | – | 🟢 ▲ 7.6% | – | – |
+| 10 | ▼4 | **ET**<br><sub>Energy Transfer Partners</sub> | 37<br><sub>🔴▼ -29%</sub> | – | 🟢 ▲ 1.3% | – | – |
 
-<img src="assets/trend.svg?v=202612171837" alt="Retail sentiment trend over the last sessions" width="100%">
+<img src="assets/trend.svg?v=202612181819" alt="Retail sentiment trend over the last sessions" width="100%">
 
 <sub>Mentions: ApeWisdom (measured) · Prices: last session, Yahoo Finance · Mood: AI-scored from forum text</sub><br>
 <sub>Scanning 12 communities: r/wallstreetbets · r/stocks · r/investing · r/ValueInvesting · r/StockMarket · r/options · r/Superstonk · r/RobinHood · r/smallstreetbets · r/StocksAndTrading · r/Daytrading · r/pennystocks</sub>

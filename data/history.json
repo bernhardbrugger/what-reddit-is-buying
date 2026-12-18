@@ -1273,6 +1273,74 @@
      "bullish_pct": 50
     }
    ]
+  },
+  {
+   "date": "2026-12-18",
+   "bullish_pct": 60,
+   "bearish_pct": 40,
+   "headline": "Retail chases the tech rebound as option activity surges.",
+   "top": [
+    {
+     "ticker": "MU",
+     "rank": 1,
+     "mentions": 1274,
+     "bullish_pct": 65
+    },
+    {
+     "ticker": "NVDA",
+     "rank": 2,
+     "mentions": 449,
+     "bullish_pct": 58
+    },
+    {
+     "ticker": "AMD",
+     "rank": 3,
+     "mentions": 76,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "SNDK",
+     "rank": 4,
+     "mentions": 74,
+     "bullish_pct": 60
+    },
+    {
+     "ticker": "DTE",
+     "rank": 5,
+     "mentions": 64,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "TSLA",
+     "rank": 6,
+     "mentions": 42,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "NKE",
+     "rank": 7,
+     "mentions": 41,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "GOOGL",
+     "rank": 8,
+     "mentions": 40,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "BB",
+     "rank": 9,
+     "mentions": 39,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "ET",
+     "rank": 10,
+     "mentions": 37,
+     "bullish_pct": 50
+    }
+   ]
   }
  ]
 }
