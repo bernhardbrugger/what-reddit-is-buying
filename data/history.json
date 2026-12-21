@@ -1341,6 +1341,74 @@
      "bullish_pct": 50
     }
    ]
+  },
+  {
+   "date": "2026-12-21",
+   "bullish_pct": 60,
+   "bearish_pct": 32,
+   "headline": "Retail buyers chase upside as call volume leads the crowd.",
+   "top": [
+    {
+     "ticker": "NVDA",
+     "rank": 1,
+     "mentions": 259,
+     "bullish_pct": 58
+    },
+    {
+     "ticker": "MU",
+     "rank": 2,
+     "mentions": 140,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "ASTS",
+     "rank": 3,
+     "mentions": 122,
+     "bullish_pct": 85
+    },
+    {
+     "ticker": "DTE",
+     "rank": 4,
+     "mentions": 65,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "GOOG",
+     "rank": 5,
+     "mentions": 63,
+     "bullish_pct": 70
+    },
+    {
+     "ticker": "GOOGL",
+     "rank": 6,
+     "mentions": 56,
+     "bullish_pct": 75
+    },
+    {
+     "ticker": "SPCX",
+     "rank": 7,
+     "mentions": 40,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "ET",
+     "rank": 8,
+     "mentions": 38,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "MSTR",
+     "rank": 9,
+     "mentions": 34,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "SNDK",
+     "rank": 10,
+     "mentions": 31,
+     "bullish_pct": 50
+    }
+   ]
   }
  ]
 }

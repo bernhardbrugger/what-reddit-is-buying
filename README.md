@@ -19,24 +19,26 @@
 ## Today's board
 
 <!-- RANKING:START -->
-<img src="assets/board.svg?v=202612181819" alt="Reddit sentiment board: Retail chases the tech rebound as option activity surges." width="100%">
+<img src="assets/board.svg?v=202612212147" alt="Reddit sentiment board: Retail buyers chase upside as call volume leads the crowd." width="100%">
 
-<sub>Updated Friday, 18 Dec 2026 · 18:19 UTC</sub>
+<sub>Updated Monday, 21 Dec 2026 · 21:47 UTC</sub>
+
+> **Dow Jones** 🟢 ▲ 0.45% · **S\&P 500** 🟢 ▲ 0.66% · **Nasdaq** 🟢 ▲ 0.52% · **Russell** 🟢 ▲ 0.32% · **VIX** 🔴 ▼ 2.24%
 
 | # | Move | Ticker | Mentions 24h | Mood | Price | Theme | Signal |
 |--:|:-:|:--|--:|:--|--:|:--|:--|
-| 1 | ▲1 | **MU**<br><sub>Micron Technology</sub> | 1,274<br><sub>🔥 +247%</sub> | 🟢 65% bull | 🔴 ▼ 6.6% | 🛒 Dip buy | Retail is aggressively buying the memory market dip. |
-| 2 | ▼1 | **NVDA**<br><sub>NVIDIA</sub> | 449<br><sub>🔴▼ -49%</sub> | 🟢 58% bull | 🟢 ▲ 1.1% | 🛒 Dip buy | Bulls are loading calls to play a potential rebound. |
-| 3 | – | **AMD**<br><sub>AMD</sub> | 76<br><sub>🔴▼ -23%</sub> | ⚪ 50% bull | 🟢 ▲ 1.0% | 🏭 Sector | Traders hold positions while watching sector peers. |
-| 4 | 🆕 | **SNDK**<br><sub>Sandisk</sub> | 74<br><sub>🔥 +139%</sub> | 🟢 60% bull | 🔴 ▼ 7.8% | 🚀 Momentum | Retail buyers chase upside momentum across memory. |
-| 5 | ▼1 | **DTE**<br><sub>DTE Energy</sub> | 64<br><sub>🔴▼ -2%</sub> | – | 🟢 ▲ 0.4% | – | – |
-| 6 | 🆕 | **TSLA**<br><sub>Tesla</sub> | 42<br><sub>🔥 +282%</sub> | – | 🟢 ▲ 3.7% | – | – |
-| 7 | 🆕 | **NKE**<br><sub>Nike</sub> | 41 | – | 🔴 ▼ 4.8% | – | – |
-| 8 | 🆕 | **GOOGL**<br><sub>Alphabet \(Google\)</sub> | 40<br><sub>🟢▲ +25%</sub> | – | 🟢 ▲ 0.8% | – | – |
-| 9 | 🆕 | **BB**<br><sub>BlackBerry</sub> | 39 | – | 🟢 ▲ 7.6% | – | – |
-| 10 | ▼4 | **ET**<br><sub>Energy Transfer Partners</sub> | 37<br><sub>🔴▼ -29%</sub> | – | 🟢 ▲ 1.3% | – | – |
+| 1 | ▲1 | **NVDA**<br><sub>NVIDIA</sub> | 259<br><sub>🔥 +582%</sub> | 🟢 58% bull | 🟢 ▲ 0.2% | 🚀 Momentum | Bulls load calls while short sellers attempt to cap the move. |
+| 2 | ▼1 | **MU**<br><sub>Micron Technology</sub> | 140<br><sub>🔥 +460%</sub> | – | 🔴 ▼ 0.8% | – | – |
+| 3 | 🆕 | **ASTS**<br><sub>AST SpaceMobile</sub> | 122 | 🟢 85% bull | 🟢 ▲ 16.8% | 🚀 Momentum | Traders rush into long calls to ride the latest surge. |
+| 4 | ▲1 | **DTE**<br><sub>DTE Energy</sub> | 65<br><sub>🔥 +210%</sub> | – | 🔴 ▼ 0.2% | – | – |
+| 5 | 🆕 | **GOOG**<br><sub>Alphabet \(Google\)</sub> | 63 | 🟢 70% bull | 🟢 ▲ 2.6% | 🚀 Momentum | Long term investors steadily accumulate positions. |
+| 6 | ▲2 | **GOOGL**<br><sub>Alphabet \(Google\)</sub> | 56<br><sub>🔥 +460%</sub> | 🟢 75% bull | 🟢 ▲ 2.7% | 🚀 Momentum | Retail holds onto core long positions with quiet confidence. |
+| 7 | 🆕 | **SPCX**<br><sub>SpaceX</sub> | 40 | – | 🔴 ▼ 1.4% | – | – |
+| 8 | ▲2 | **ET**<br><sub>Energy Transfer Partners</sub> | 38 | – | 🟢 ▲ 0.9% | – | – |
+| 9 | 🆕 | **MSTR**<br><sub>MicroStrategy</sub> | 34 | – | 🔴 ▼ 2.0% | – | – |
+| 10 | ▼6 | **SNDK**<br><sub>Sandisk</sub> | 31 | – | 🔴 ▼ 0.5% | – | – |
 
-<img src="assets/trend.svg?v=202612181819" alt="Retail sentiment trend over the last sessions" width="100%">
+<img src="assets/trend.svg?v=202612212147" alt="Retail sentiment trend over the last sessions" width="100%">
 
 <sub>Mentions: ApeWisdom (measured) · Prices: last session, Yahoo Finance · Mood: AI-scored from forum text</sub><br>
 <sub>Scanning 12 communities: r/wallstreetbets · r/stocks · r/investing · r/ValueInvesting · r/StockMarket · r/options · r/Superstonk · r/RobinHood · r/smallstreetbets · r/StocksAndTrading · r/Daytrading · r/pennystocks</sub>
