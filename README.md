@@ -19,26 +19,26 @@
 ## Today's board
 
 <!-- RANKING:START -->
-<img src="assets/board.svg?v=202612212147" alt="Reddit sentiment board: Retail buyers chase upside as call volume leads the crowd." width="100%">
+<img src="assets/board.svg?v=202612222000" alt="Reddit sentiment board: Retail traders hedge downside while selectively buying strength." width="100%">
 
-<sub>Updated Monday, 21 Dec 2026 · 21:47 UTC</sub>
+<sub>Updated Tuesday, 22 Dec 2026 · 20:00 UTC</sub>
 
-> **Dow Jones** 🟢 ▲ 0.45% · **S\&P 500** 🟢 ▲ 0.66% · **Nasdaq** 🟢 ▲ 0.52% · **Russell** 🟢 ▲ 0.32% · **VIX** 🔴 ▼ 2.24%
+> **Dow Jones** 🔴 ▼ 0.12% · **S\&P 500** 🔴 ▼ 0.62% · **Nasdaq** 🔴 ▼ 1.31% · **Russell** 🔴 ▼ 0.70% · **VIX** 🟢 ▲ 3.24%
 
 | # | Move | Ticker | Mentions 24h | Mood | Price | Theme | Signal |
 |--:|:-:|:--|--:|:--|--:|:--|:--|
-| 1 | ▲1 | **NVDA**<br><sub>NVIDIA</sub> | 259<br><sub>🔥 +582%</sub> | 🟢 58% bull | 🟢 ▲ 0.2% | 🚀 Momentum | Bulls load calls while short sellers attempt to cap the move. |
-| 2 | ▼1 | **MU**<br><sub>Micron Technology</sub> | 140<br><sub>🔥 +460%</sub> | – | 🔴 ▼ 0.8% | – | – |
-| 3 | 🆕 | **ASTS**<br><sub>AST SpaceMobile</sub> | 122 | 🟢 85% bull | 🟢 ▲ 16.8% | 🚀 Momentum | Traders rush into long calls to ride the latest surge. |
-| 4 | ▲1 | **DTE**<br><sub>DTE Energy</sub> | 65<br><sub>🔥 +210%</sub> | – | 🔴 ▼ 0.2% | – | – |
-| 5 | 🆕 | **GOOG**<br><sub>Alphabet \(Google\)</sub> | 63 | 🟢 70% bull | 🟢 ▲ 2.6% | 🚀 Momentum | Long term investors steadily accumulate positions. |
-| 6 | ▲2 | **GOOGL**<br><sub>Alphabet \(Google\)</sub> | 56<br><sub>🔥 +460%</sub> | 🟢 75% bull | 🟢 ▲ 2.7% | 🚀 Momentum | Retail holds onto core long positions with quiet confidence. |
-| 7 | 🆕 | **SPCX**<br><sub>SpaceX</sub> | 40 | – | 🔴 ▼ 1.4% | – | – |
-| 8 | ▲2 | **ET**<br><sub>Energy Transfer Partners</sub> | 38 | – | 🟢 ▲ 0.9% | – | – |
-| 9 | 🆕 | **MSTR**<br><sub>MicroStrategy</sub> | 34 | – | 🔴 ▼ 2.0% | – | – |
-| 10 | ▼6 | **SNDK**<br><sub>Sandisk</sub> | 31 | – | 🔴 ▼ 0.5% | – | – |
+| 1 | – | **NVDA**<br><sub>NVIDIA</sub> | 315<br><sub>🟢▲ +33%</sub> | 🟢 75% bull | 🔴 ▼ 4.5% | 🚀 Momentum | Traders are chasing the recent momentum with fresh call options. |
+| 2 | – | **MU**<br><sub>Micron Technology</sub> | 96<br><sub>🔴▼ -26%</sub> | – | 🔴 ▼ 4.0% | – | – |
+| 3 | ▲1 | **DTE**<br><sub>DTE Energy</sub> | 63<br><sub>🟢▲ +12%</sub> | – | 🟢 ▲ 0.9% | – | – |
+| 4 | ▲3 | **SPCX**<br><sub>SpaceX</sub> | 60<br><sub>🔥 +94%</sub> | – | 🔴 ▼ 1.3% | – | – |
+| 5 | 🆕 | **AMD**<br><sub>AMD</sub> | 54<br><sub>🔥 +135%</sub> | 🟢 70% bull | 🔴 ▼ 6.8% | 🚀 Momentum | Bulls are stepping in following technical breakout signals. |
+| 6 | 🆕 | **XRX**<br><sub>Xerox</sub> | 46<br><sub>🔥 +318%</sub> | – | 🟢 ▲ 19.6% | – | – |
+| 7 | ▼4 | **ASTS**<br><sub>AST SpaceMobile</sub> | 44<br><sub>🔴▼ -61%</sub> | – | 🔴 ▼ 8.0% | – | – |
+| 8 | 🆕 | **VT**<br><sub>Vanguard Group, Inc. - Vanguard Total World Stock ETF</sub> | 39 | – | 🔴 ▼ 0.5% | – | – |
+| 9 | ▼4 | **GOOG**<br><sub>Alphabet \(Google\)</sub> | 32<br><sub>🔴▼ -43%</sub> | 🟢 80% bull | 🔴 ▼ 0.2% | 🛒 Dip buy | Long term investors are accumulating shares on perceived value. |
+| 10 | ▼4 | **GOOGL**<br><sub>Alphabet \(Google\)</sub> | 30<br><sub>🔴▼ -40%</sub> | 🟢 80% bull | 🔴 ▼ 0.4% | 🛒 Dip buy | Retail buyers continue building long term core positions. |
 
-<img src="assets/trend.svg?v=202612212147" alt="Retail sentiment trend over the last sessions" width="100%">
+<img src="assets/trend.svg?v=202612222000" alt="Retail sentiment trend over the last sessions" width="100%">
 
 <sub>Mentions: ApeWisdom (measured) · Prices: last session, Yahoo Finance · Mood: AI-scored from forum text</sub><br>
 <sub>Scanning 12 communities: r/wallstreetbets · r/stocks · r/investing · r/ValueInvesting · r/StockMarket · r/options · r/Superstonk · r/RobinHood · r/smallstreetbets · r/StocksAndTrading · r/Daytrading · r/pennystocks</sub>

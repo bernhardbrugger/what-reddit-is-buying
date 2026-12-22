@@ -1409,6 +1409,74 @@
      "bullish_pct": 50
     }
    ]
+  },
+  {
+   "date": "2026-12-22",
+   "bullish_pct": 55,
+   "bearish_pct": 35,
+   "headline": "Retail traders hedge downside while selectively buying strength.",
+   "top": [
+    {
+     "ticker": "NVDA",
+     "rank": 1,
+     "mentions": 315,
+     "bullish_pct": 75
+    },
+    {
+     "ticker": "MU",
+     "rank": 2,
+     "mentions": 96,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "DTE",
+     "rank": 3,
+     "mentions": 63,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "SPCX",
+     "rank": 4,
+     "mentions": 60,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "AMD",
+     "rank": 5,
+     "mentions": 54,
+     "bullish_pct": 70
+    },
+    {
+     "ticker": "XRX",
+     "rank": 6,
+     "mentions": 46,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "ASTS",
+     "rank": 7,
+     "mentions": 44,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "VT",
+     "rank": 8,
+     "mentions": 39,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "GOOG",
+     "rank": 9,
+     "mentions": 32,
+     "bullish_pct": 80
+    },
+    {
+     "ticker": "GOOGL",
+     "rank": 10,
+     "mentions": 30,
+     "bullish_pct": 80
+    }
+   ]
   }
  ]
 }
