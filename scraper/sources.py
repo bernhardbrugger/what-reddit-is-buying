@@ -206,7 +206,8 @@ def fetch_serpapi_data(api_key: str, cfg: Config, tickers: list[str] | None = No
                 log(f"[serpapi] {label}: {hits} usable results")
             else:
                 block, indexes = extract_market(response)
-                log(f"[serpapi] {label}: {len(indexes)} index quotes")
+                why = "" if indexes else f" ({_diagnose(response)})"
+                log(f"[serpapi] {label}: {len(indexes)} index quotes{why}")
             blocks.append(block)
         except Exception as exc:  # noqa: BLE001 - one failing call must not abort the run
             log(f"[serpapi] {label}: FAILED ({describe_error(exc)})")

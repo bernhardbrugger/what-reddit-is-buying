@@ -29,7 +29,7 @@ from config import load_config, planned_searches
 from files import REPO_ROOT
 from history import entry_from_report, load_history, previous_entry, rank_moves, save_history, with_entry
 from llm import analyze, resolve_api_key
-from marketdata import fetch_mentions, fetch_price_changes
+from marketdata import fetch_index_quotes, fetch_mentions, fetch_price_changes
 from pipeline import build_report
 from render import render_block, render_board_svg, render_trend_svg, update_readme, write_assets
 from security import describe_error, log
@@ -67,6 +67,8 @@ def main() -> int:
 
         log(f"Scanning {len(cfg.sources.subreddits)} communities (up to {planned_searches(cfg)} searches)...")
         raw_text, indexes = fetch_serpapi_data(serp_key, cfg, [c.ticker for c in candidates])
+        if cfg.sources.market_data and cfg.data.prices and not indexes:
+            indexes = fetch_index_quotes()  # free, no search credit
 
         log(f"Scoring with {cfg.llm.provider}...")
         scored = analyze(raw_text, cfg, llm_key, candidates)

@@ -16,13 +16,15 @@ from urllib.parse import quote
 from pydantic import BaseModel, ValidationError, field_validator
 
 from config import Config
-from models import TICKER_RE
+from models import TICKER_RE, IndexQuote
 from security import clean_text, describe_error, log
 
 APEWISDOM_URL = "https://apewisdom.io/api/v1.0/filter/{filter}/page/1"
 YAHOO_URL = "https://query1.finance.yahoo.com/v8/finance/chart/{symbol}?range=5d&interval=1d"
 USER_AGENT = "Mozilla/5.0 (compatible; what-reddit-is-buying)"  # generic on purpose
 MAX_BYTES = 2_000_000
+# Same five indexes, names and order as the SerpAPI market search, so the board line looks the same.
+INDEX_SYMBOLS = (("Dow Jones", "^DJI"), ("S&P 500", "^GSPC"), ("Nasdaq", "^IXIC"), ("Russell", "^RUT"), ("VIX", "^VIX"))
 MIN_BASELINE = 10  # ignore growth figures built on a tiny 24h-ago base
 
 
@@ -114,6 +116,33 @@ def extract_price_change(payload: object) -> float | None:
     except (KeyError, IndexError, TypeError):
         return None
     return float(pct) if -95 <= pct <= 900 else None
+
+
+def fetch_index_quotes(pause: float = 0.4) -> list[IndexQuote]:
+    """Index levels from Yahoo, used only when the SerpAPI market search brought nothing.
+
+    That search timed out or came back without quotes three runs in a row (16 to 18 Dec 2026), and
+    the board was published without its index line. Gives up after 2 failures in a row.
+    """
+    quotes: list[IndexQuote] = []
+    failures = 0
+    for name, symbol in INDEX_SYMBOLS:
+        if failures >= 2:
+            log("[indexes] too many failures, skipping the rest")
+            break
+        try:
+            payload = _get_json(YAHOO_URL.format(symbol=quote(symbol)), timeout=15)
+            pct = extract_price_change(payload)
+            if pct is None:
+                raise ValueError("no index level in response")
+            quotes.append(IndexQuote(name=name, change_pct=round(pct, 2)))
+            failures = 0
+        except Exception as exc:  # noqa: BLE001 - a missing index is fine
+            failures += 1
+            log(f"[indexes] {name}: unavailable ({describe_error(exc)})")
+        time.sleep(pause)
+    log(f"[indexes] Yahoo Finance fallback: {len(quotes)}/{len(INDEX_SYMBOLS)} index quotes")
+    return quotes
 
 
 def fetch_price_changes(tickers: list[str], pause: float = 0.4) -> dict[str, str]:

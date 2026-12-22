@@ -198,6 +198,11 @@ def test_non_empty_searches_are_not_retried(monkeypatch):
     assert len(client.calls) == 4
 
 
+def test_empty_market_search_logs_the_reason(monkeypatch, capsys):
+    run_fetch(monkeypatch, [forum_response(), forum_response(), forum_response(), {"error": "no results today"}])
+    assert "0 index quotes (state=None error='no results today'" in capsys.readouterr().out
+
+
 def test_no_forum_data_aborts(monkeypatch):
     with pytest.raises(RuntimeError):
         run_fetch(monkeypatch, [{}, {}, {}, {"markets": {}}])

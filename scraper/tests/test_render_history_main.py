@@ -8,7 +8,7 @@ import files
 import fetch_sentiment
 import history as hist
 import render
-from models import History, HistoryEntry, TickerSnap
+from models import History, HistoryEntry, IndexQuote, LLMReport, TickerSnap
 
 
 def entry(date, bull=50, bear=30, order=("NVDA", "TSLA", "AMD", "AAPL", "PLTR", "HOOD")):
@@ -140,7 +140,6 @@ def test_main_end_to_end_writes_board_assets_and_history(monkeypatch, tmp_path, 
     monkeypatch.setenv("LLM_API_KEY", "llm-key-value-12345")
     monkeypatch.setattr(fetch_sentiment, "fetch_serpapi_data", lambda key, cfg, tickers=None: ("raw", report.indexes))
     from marketdata import Candidate
-    from models import LLMReport
 
     cands = [Candidate(ticker=t.ticker, name=t.company_name, mentions=t.mentions, mentions_24h_ago=500) for t in report.top_tickers]
     monkeypatch.setattr(fetch_sentiment, "fetch_mentions", lambda cfg: cands)
@@ -157,6 +156,45 @@ def test_main_end_to_end_writes_board_assets_and_history(monkeypatch, tmp_path, 
     assert [e["date"] for e in saved["entries"]][-1] == report.updated_at[:10] or len(saved["entries"]) == 2
     for secret in ("serp-key-value-1234", "llm-key-value-12345"):
         assert secret not in text
+
+
+@pytest.mark.parametrize(
+    ("from_serpapi", "prices", "expected"),
+    [
+        ([], True, "Fallback Index"),  # the market search brought nothing
+        ([IndexQuote(name="Serp Index", change_pct=1.0)], True, "Serp Index"),  # it worked: Yahoo is not asked
+        ([], False, None),  # prices = false switches every Yahoo request off
+    ],
+)
+def test_index_line_falls_back_to_yahoo_only_when_needed(monkeypatch, tmp_path, from_serpapi, prices, expected):
+    readme = tmp_path / "README.md"
+    readme.write_text(f"{render.RANKING_START}\n{render.RANKING_END}\n", encoding="utf-8")
+    monkeypatch.setattr(files, "README_PATH", readme)
+    monkeypatch.setattr(files, "ASSETS_DIR", tmp_path / "assets")
+    monkeypatch.setattr(files, "HISTORY_PATH", tmp_path / "data" / "history.json")
+    monkeypatch.setattr(fetch_sentiment, "load_dotenv", lambda *_a, **_k: None)
+    monkeypatch.setenv("SERPAPI_KEY", "serp-key-value-1234")
+    monkeypatch.setenv("LLM_API_KEY", "llm-key-value-12345")
+    cfg = fetch_sentiment.load_config()
+    cfg.data.prices = prices
+    monkeypatch.setattr(fetch_sentiment, "load_config", lambda: cfg)
+    monkeypatch.setattr(fetch_sentiment, "fetch_mentions", lambda cfg: [])
+    monkeypatch.setattr(fetch_sentiment, "fetch_serpapi_data", lambda key, cfg, tickers=None: ("raw", from_serpapi))
+    monkeypatch.setattr(fetch_sentiment, "fetch_price_changes", lambda tickers: {})
+    asked = []
+
+    def fallback():
+        asked.append(1)
+        return [IndexQuote(name="Fallback Index", change_pct=0.5)]
+
+    monkeypatch.setattr(fetch_sentiment, "fetch_index_quotes", fallback)
+    scored = LLMReport.model_validate(report_payload(count=6))
+    monkeypatch.setattr(fetch_sentiment, "analyze", lambda raw, cfg, key, candidates=None: scored)
+
+    assert fetch_sentiment.main() == 0
+    text = readme.read_text(encoding="utf-8")
+    assert [n for n in ("Fallback Index", "Serp Index") if n in text] == ([expected] if expected else [])
+    assert bool(asked) == (expected == "Fallback Index")
 
 
 def test_main_failure_leaves_everything_untouched(monkeypatch, tmp_path):

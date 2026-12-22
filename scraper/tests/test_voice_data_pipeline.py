@@ -139,6 +139,31 @@ def test_fetch_price_changes_formats_and_gives_up_after_three_failures(monkeypat
     assert len(calls) == 4  # NVDA + three failures, then it stops hammering the endpoint
 
 
+def test_index_fallback_keeps_names_order_and_signs(monkeypatch):
+    monkeypatch.setattr(marketdata.time, "sleep", lambda s: None)
+    moves = {"%5EDJI": 0.454, "%5EGSPC": 0.655, "%5EIXIC": 0.519, "%5EVIX": -2.243}  # no Russell
+
+    def fake(url, timeout=0):
+        symbol = url.split("/chart/")[1].split("?")[0]
+        return yahoo({"regularMarketChangePercent": moves[symbol]}) if symbol in moves else {"chart": {"result": None}}
+
+    monkeypatch.setattr(marketdata, "_get_json", fake)
+    out = [(q.name, q.change_pct) for q in marketdata.fetch_index_quotes()]
+    assert out == [("Dow Jones", 0.45), ("S&P 500", 0.66), ("Nasdaq", 0.52), ("VIX", -2.24)]  # missing, not invented
+
+
+def test_index_fallback_gives_up_after_two_failures(monkeypatch):
+    monkeypatch.setattr(marketdata.time, "sleep", lambda s: None)
+    calls = []
+
+    def blocked(url, timeout=0):
+        calls.append(url)
+        raise OSError("blocked")
+
+    monkeypatch.setattr(marketdata, "_get_json", blocked)
+    assert marketdata.fetch_index_quotes() == [] and len(calls) == 2
+
+
 # --- merge -------------------------------------------------------------------------------- #
 
 def scored(**first):
