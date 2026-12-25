@@ -8,6 +8,7 @@ from models import DailyReport, IndexQuote, LLMReport, TickerSentiment
 from security import log
 from voice import neutral_headline, safe_headline, safe_take
 
+MIN_MEASURED_TICKERS = 3
 MIN_ESTIMATED_TICKERS = 5
 
 
@@ -53,7 +54,7 @@ def build_report(
             )
         )
 
-    minimum = 3 if measured else MIN_ESTIMATED_TICKERS
+    minimum = MIN_MEASURED_TICKERS if measured else MIN_ESTIMATED_TICKERS
     if len(rows) < minimum:
         raise RuntimeError(f"only {len(rows)} usable tickers after merging (need at least {minimum})")
 

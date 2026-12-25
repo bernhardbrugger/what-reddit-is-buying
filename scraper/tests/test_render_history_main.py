@@ -197,6 +197,62 @@ def test_index_line_falls_back_to_yahoo_only_when_needed(monkeypatch, tmp_path, 
     assert bool(asked) == (expected == "Fallback Index")
 
 
+@pytest.mark.parametrize("count", [3, 4])
+def test_quiet_day_publishes_a_short_measured_board(monkeypatch, tmp_path, count):
+    """25 Dec 2026: four measured tickers were dropped for model estimates, and the run failed."""
+    from marketdata import Candidate
+
+    readme = tmp_path / "README.md"
+    readme.write_text(f"{render.RANKING_START}\n{render.RANKING_END}\n", encoding="utf-8")
+    monkeypatch.setattr(files, "README_PATH", readme)
+    monkeypatch.setattr(files, "ASSETS_DIR", tmp_path / "assets")
+    monkeypatch.setattr(files, "HISTORY_PATH", tmp_path / "data" / "history.json")
+    monkeypatch.setattr(fetch_sentiment, "load_dotenv", lambda *_a, **_k: None)
+    monkeypatch.setenv("SERPAPI_KEY", "serp-key-value-1234")
+    monkeypatch.setenv("LLM_API_KEY", "llm-key-value-12345")
+    cands = [Candidate(ticker=t, name=t, mentions=39 - i) for i, t in enumerate(("NVDA", "TSLA", "AMD", "AAPL")[:count])]
+    monkeypatch.setattr(fetch_sentiment, "fetch_mentions", lambda cfg: cands)
+    monkeypatch.setattr(fetch_sentiment, "fetch_index_quotes", lambda: [])
+    monkeypatch.setattr(fetch_sentiment, "fetch_price_changes", lambda tickers: {})
+    searched, scored_with = [], []
+
+    def search(key, cfg, tickers=None):
+        searched.append(tickers)
+        return "raw", []
+
+    def score(raw, cfg, key, candidates=None):
+        scored_with.append(candidates)
+        return LLMReport.model_validate(report_payload(count=6))
+
+    monkeypatch.setattr(fetch_sentiment, "fetch_serpapi_data", search)
+    monkeypatch.setattr(fetch_sentiment, "analyze", score)
+
+    assert fetch_sentiment.main() == 0
+    assert searched == [[c.ticker for c in cands]] and scored_with == [cands]
+    text = readme.read_text(encoding="utf-8")
+    assert "Mentions: ApeWisdom (measured)" in text and "~" not in text
+    assert "| 39 |" in text and f"| {count} |" in text and f"| {count + 1} |" not in text
+
+
+def test_too_quiet_a_day_stops_before_spending_credits(monkeypatch, tmp_path, capsys):
+    from marketdata import Candidate
+
+    readme = tmp_path / "README.md"
+    readme.write_text("old board", encoding="utf-8")
+    monkeypatch.setattr(files, "README_PATH", readme)
+    monkeypatch.setattr(fetch_sentiment, "load_dotenv", lambda *_a, **_k: None)
+    monkeypatch.setenv("SERPAPI_KEY", "serp-key-value-1234")
+    monkeypatch.setenv("LLM_API_KEY", "llm-key-value-12345")
+    monkeypatch.setattr(fetch_sentiment, "fetch_mentions", lambda cfg: [Candidate(ticker=t, name=t, mentions=30) for t in ("NVDA", "AMD")])
+    spent = []
+    monkeypatch.setattr(fetch_sentiment, "fetch_serpapi_data", lambda *_a, **_k: spent.append("search") or ("raw", []))
+    monkeypatch.setattr(fetch_sentiment, "analyze", lambda *_a, **_k: spent.append("model"))
+
+    assert fetch_sentiment.main() == 1
+    assert spent == [] and readme.read_text(encoding="utf-8") == "old board"
+    assert "quiet day: only 2 tickers" in capsys.readouterr().out
+
+
 def test_main_failure_leaves_everything_untouched(monkeypatch, tmp_path):
     readme = tmp_path / "README.md"
     original = f"top\n{render.RANKING_START}\nkeep me\n{render.RANKING_END}\n"

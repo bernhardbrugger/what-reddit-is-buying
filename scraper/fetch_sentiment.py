@@ -30,7 +30,7 @@ from files import REPO_ROOT
 from history import entry_from_report, load_history, previous_entry, rank_moves, save_history, with_entry
 from llm import analyze, resolve_api_key
 from marketdata import fetch_index_quotes, fetch_mentions, fetch_price_changes
-from pipeline import build_report
+from pipeline import MIN_MEASURED_TICKERS, build_report
 from render import render_block, render_board_svg, render_trend_svg, update_readme, write_assets
 from security import describe_error, log
 from sources import fetch_serpapi_data
@@ -61,9 +61,11 @@ def main() -> int:
 
     try:
         candidates = fetch_mentions(cfg)  # free, so it runs first and tells the forum search what to look for
-        if 0 < len(candidates) < 5:
-            log("[mentions] fewer than 5 measured tickers, falling back to model estimates")
-            candidates = []
+        if 0 < len(candidates) < MIN_MEASURED_TICKERS:  # stop before spending credits; never trade real counts for guesses
+            raise RuntimeError(
+                f"quiet day: only {len(candidates)} tickers reach min_mentions = {cfg.data.min_mentions} "
+                f"(need at least {MIN_MEASURED_TICKERS})"
+            )
 
         log(f"Scanning {len(cfg.sources.subreddits)} communities (up to {planned_searches(cfg)} searches)...")
         raw_text, indexes = fetch_serpapi_data(serp_key, cfg, [c.ticker for c in candidates])
