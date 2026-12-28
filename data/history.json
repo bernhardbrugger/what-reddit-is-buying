@@ -1613,6 +1613,74 @@
      "bullish_pct": 50
     }
    ]
+  },
+  {
+   "date": "2026-12-28",
+   "bullish_pct": 52,
+   "bearish_pct": 48,
+   "headline": "Crowd debates dip buying amidst choppy index action",
+   "top": [
+    {
+     "ticker": "NVDA",
+     "rank": 1,
+     "mentions": 182,
+     "bullish_pct": 55
+    },
+    {
+     "ticker": "MU",
+     "rank": 2,
+     "mentions": 92,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "AMZN",
+     "rank": 3,
+     "mentions": 32,
+     "bullish_pct": 60
+    },
+    {
+     "ticker": "XRX",
+     "rank": 4,
+     "mentions": 32,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "DTE",
+     "rank": 5,
+     "mentions": 26,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "MSTR",
+     "rank": 6,
+     "mentions": 23,
+     "bullish_pct": 65
+    },
+    {
+     "ticker": "EU",
+     "rank": 7,
+     "mentions": 23,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "AMD",
+     "rank": 8,
+     "mentions": 21,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "GOOG",
+     "rank": 9,
+     "mentions": 20,
+     "bullish_pct": 60
+    },
+    {
+     "ticker": "MAGA",
+     "rank": 10,
+     "mentions": 20,
+     "bullish_pct": 50
+    }
+   ]
   }
  ]
 }
