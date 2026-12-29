@@ -1681,6 +1681,74 @@
      "bullish_pct": 50
     }
    ]
+  },
+  {
+   "date": "2026-12-29",
+   "bullish_pct": 54,
+   "bearish_pct": 46,
+   "headline": "Retail traders hunt for tech bargains amid momentum rotation",
+   "top": [
+    {
+     "ticker": "MU",
+     "rank": 1,
+     "mentions": 171,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "NVDA",
+     "rank": 2,
+     "mentions": 136,
+     "bullish_pct": 60
+    },
+    {
+     "ticker": "XRX",
+     "rank": 3,
+     "mentions": 62,
+     "bullish_pct": 80
+    },
+    {
+     "ticker": "GOOGL",
+     "rank": 4,
+     "mentions": 61,
+     "bullish_pct": 55
+    },
+    {
+     "ticker": "GOOG",
+     "rank": 5,
+     "mentions": 46,
+     "bullish_pct": 45
+    },
+    {
+     "ticker": "SPCX",
+     "rank": 6,
+     "mentions": 37,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "DTE",
+     "rank": 7,
+     "mentions": 34,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "CD",
+     "rank": 8,
+     "mentions": 28,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "PLTR",
+     "rank": 9,
+     "mentions": 24,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "AMD",
+     "rank": 10,
+     "mentions": 23,
+     "bullish_pct": 70
+    }
+   ]
   }
  ]
 }

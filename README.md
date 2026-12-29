@@ -19,26 +19,26 @@
 ## Today's board
 
 <!-- RANKING:START -->
-<img src="assets/board.svg?v=202612282331" alt="Reddit sentiment board: Crowd debates dip buying amidst choppy index action" width="100%">
+<img src="assets/board.svg?v=202612292055" alt="Reddit sentiment board: Retail traders hunt for tech bargains amid momentum rotation" width="100%">
 
-<sub>Updated Monday, 28 Dec 2026 · 23:31 UTC</sub>
+<sub>Updated Tuesday, 29 Dec 2026 · 20:55 UTC</sub>
 
-> **Dow Jones** 🔴 ▼ 0.11% · **S\&P 500** 🔴 ▼ 0.16% · **Nasdaq** 🔴 ▼ 0.38% · **Russell** 🔴 ▼ 0.34% · **VIX** 🟢 ▲ 4.12%
+> **Dow Jones** 🔴 ▼ 0.03% · **S\&P 500** 🔴 ▼ 0.35% · **Nasdaq** 🔴 ▼ 0.68% · **Russell** 🔴 ▼ 0.24% · **VIX** 🟢 ▲ 0.52%
 
 | # | Move | Ticker | Mentions 24h | Mood | Price | Theme | Signal |
 |--:|:-:|:--|--:|:--|--:|:--|:--|
-| 1 | – | **NVDA**<br><sub>NVIDIA</sub> | 182<br><sub>🔥 +323%</sub> | 🟢 55% bull | ⚪ ▬ 0.0% | 🛒 Dip buy | Adding shares after recent pullbacks |
-| 2 | – | **MU**<br><sub>Micron Technology</sub> | 92 | – | 🔴 ▼ 1.8% | – | – |
-| 3 | 🆕 | **AMZN**<br><sub>Amazon</sub> | 32 | 🟢 60% bull | 🔴 ▼ 0.1% | 🚀 Momentum | Mentioned as a core portfolio anchor |
-| 4 | 🆕 | **XRX**<br><sub>Xerox</sub> | 32 | – | 🟢 ▲ 35.1% | – | – |
-| 5 | ▼2 | **DTE**<br><sub>DTE Energy</sub> | 26<br><sub>🔥 +136%</sub> | – | 🔴 ▼ 0.3% | – | – |
-| 6 | – | **MSTR**<br><sub>MicroStrategy</sub> | 23 | 🟢 65% bull | 🔴 ▼ 3.5% | 🚀 Momentum | Loading up option contracts |
-| 7 | 🆕 | **EU**<br><sub>enCore Energy</sub> | 23<br><sub>🔥 +130%</sub> | – | 🔴 ▼ 12.0% | – | – |
-| 8 | ▼3 | **AMD**<br><sub>AMD</sub> | 21 | – | 🟢 ▲ 0.6% | – | – |
-| 9 | ▼1 | **GOOG**<br><sub>Alphabet \(Google\)</sub> | 20 | 🟢 60% bull | 🔴 ▼ 1.2% | 🚀 Momentum | Discussed as a primary tech holding |
-| 10 | 🆕 | **MAGA**<br><sub>ETF Series Solutions Trust - Point Bridge GOP Stock Tracker </sub> | 20 | – | ⚪ ▬ 0.0% | – | – |
+| 1 | ▲1 | **MU**<br><sub>Micron Technology</sub> | 171<br><sub>🔥 +97%</sub> | – | 🔴 ▼ 4.7% | – | – |
+| 2 | ▼1 | **NVDA**<br><sub>NVIDIA</sub> | 136<br><sub>🔴▼ -25%</sub> | 🟢 60% bull | 🔴 ▼ 1.3% | 🛒 Dip buy | Traders are actively stepping in to buy the sharp selloff. |
+| 3 | ▲1 | **XRX**<br><sub>Xerox</sub> | 62<br><sub>🔥 +158%</sub> | 🟢 80% bull | 🔴 ▼ 15.2% | 🔥 Squeeze | Retail buyers are piling into short squeeze hype and upside options. |
+| 4 | 🆕 | **GOOGL**<br><sub>Alphabet \(Google\)</sub> | 61<br><sub>🔥 +369%</sub> | 🟢 55% bull | 🔴 ▼ 1.6% | 🛒 Dip buy | Bargain hunters are cautiously adding exposure on weakness. |
+| 5 | ▲4 | **GOOG**<br><sub>Alphabet \(Google\)</sub> | 46<br><sub>🔥 +92%</sub> | 🔴 45% bull | 🔴 ▼ 1.4% | 🛒 Dip buy | Frustrated retail holders are keeping positions largely flat. |
+| 6 | 🆕 | **SPCX**<br><sub>SpaceX</sub> | 37<br><sub>🔥 +147%</sub> | – | ⚪ ▬ 0.0% | – | – |
+| 7 | ▼2 | **DTE**<br><sub>DTE Energy</sub> | 34<br><sub>🟢▲ +36%</sub> | – | 🔴 ▼ 0.2% | – | – |
+| 8 | 🆕 | **CD**<br><sub>Chindata</sub> | 28 | – | 🔴 ▼ 6.0% | – | – |
+| 9 | 🆕 | **PLTR**<br><sub>Palantir</sub> | 24 | – | 🟢 ▲ 0.7% | – | – |
+| 10 | ▼2 | **AMD**<br><sub>AMD</sub> | 23<br><sub>🟢▲ +10%</sub> | 🟢 70% bull | 🔴 ▼ 1.7% | 🚀 Momentum | Desk flow turns optimistic as momentum traders load call options. |
 
-<img src="assets/trend.svg?v=202612282331" alt="Retail sentiment trend over the last sessions" width="100%">
+<img src="assets/trend.svg?v=202612292055" alt="Retail sentiment trend over the last sessions" width="100%">
 
 <sub>Mentions: ApeWisdom (measured) · Prices: last session, Yahoo Finance · Mood: AI-scored from forum text</sub><br>
 <sub>Scanning 12 communities: r/wallstreetbets · r/stocks · r/investing · r/ValueInvesting · r/StockMarket · r/options · r/Superstonk · r/RobinHood · r/smallstreetbets · r/StocksAndTrading · r/Daytrading · r/pennystocks</sub>
