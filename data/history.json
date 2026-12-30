@@ -1749,6 +1749,74 @@
      "bullish_pct": 70
     }
    ]
+  },
+  {
+   "date": "2026-12-30",
+   "bullish_pct": 45,
+   "bearish_pct": 50,
+   "headline": "Retail tilts cautious as put activity picks up",
+   "top": [
+    {
+     "ticker": "MU",
+     "rank": 1,
+     "mentions": 195,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "NVDA",
+     "rank": 2,
+     "mentions": 143,
+     "bullish_pct": 65
+    },
+    {
+     "ticker": "SPCX",
+     "rank": 3,
+     "mentions": 52,
+     "bullish_pct": 70
+    },
+    {
+     "ticker": "PLTR",
+     "rank": 4,
+     "mentions": 40,
+     "bullish_pct": 60
+    },
+    {
+     "ticker": "DTE",
+     "rank": 5,
+     "mentions": 38,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "PANW",
+     "rank": 6,
+     "mentions": 37,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "GOOG",
+     "rank": 7,
+     "mentions": 36,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "GOOGL",
+     "rank": 8,
+     "mentions": 36,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "CD",
+     "rank": 9,
+     "mentions": 33,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "META",
+     "rank": 10,
+     "mentions": 27,
+     "bullish_pct": 40
+    }
+   ]
   }
  ]
 }
