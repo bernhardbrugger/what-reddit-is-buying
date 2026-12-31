@@ -1817,6 +1817,74 @@
      "bullish_pct": 40
     }
    ]
+  },
+  {
+   "date": "2026-12-31",
+   "bullish_pct": 42,
+   "bearish_pct": 58,
+   "headline": "Retail is cautiously buying dips amid growing skepticism",
+   "top": [
+    {
+     "ticker": "MU",
+     "rank": 1,
+     "mentions": 128,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "NVDA",
+     "rank": 2,
+     "mentions": 111,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "DTE",
+     "rank": 3,
+     "mentions": 47,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "ON",
+     "rank": 4,
+     "mentions": 42,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "TSLA",
+     "rank": 5,
+     "mentions": 41,
+     "bullish_pct": 35
+    },
+    {
+     "ticker": "GOOG",
+     "rank": 6,
+     "mentions": 31,
+     "bullish_pct": 30
+    },
+    {
+     "ticker": "PANW",
+     "rank": 7,
+     "mentions": 30,
+     "bullish_pct": 30
+    },
+    {
+     "ticker": "PLTR",
+     "rank": 8,
+     "mentions": 26,
+     "bullish_pct": 50
+    },
+    {
+     "ticker": "SPCX",
+     "rank": 9,
+     "mentions": 22,
+     "bullish_pct": 30
+    },
+    {
+     "ticker": "GOOGL",
+     "rank": 10,
+     "mentions": 21,
+     "bullish_pct": 30
+    }
+   ]
   }
  ]
 }

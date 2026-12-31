@@ -19,26 +19,26 @@
 ## Today's board
 
 <!-- RANKING:START -->
-<img src="assets/board.svg?v=202612302023" alt="Reddit sentiment board: Retail tilts cautious as put activity picks up" width="100%">
+<img src="assets/board.svg?v=202612312039" alt="Reddit sentiment board: Retail is cautiously buying dips amid growing skepticism" width="100%">
 
-<sub>Updated Wednesday, 30 Dec 2026 · 20:23 UTC</sub>
+<sub>Updated Thursday, 31 Dec 2026 · 20:39 UTC</sub>
 
-> **Dow Jones** 🔴 ▼ 1.03% · **S\&P 500** 🔴 ▼ 1.01% · **Nasdaq** 🔴 ▼ 1.07% · **Russell** 🔴 ▼ 1.87% · **VIX** 🟢 ▲ 11.51%
+> **Dow Jones** 🔴 ▼ 0.94% · **S\&P 500** 🔴 ▼ 0.97% · **Nasdaq** 🔴 ▼ 1.01% · **Russell** 🔴 ▼ 0.99% · **VIX** 🟢 ▲ 5.83%
 
 | # | Move | Ticker | Mentions 24h | Mood | Price | Theme | Signal |
 |--:|:-:|:--|--:|:--|--:|:--|:--|
-| 1 | – | **MU**<br><sub>Micron Technology</sub> | 195<br><sub>🟢▲ +34%</sub> | – | 🔴 ▼ 1.9% | – | – |
-| 2 | – | **NVDA**<br><sub>NVIDIA</sub> | 143<br><sub>🔴▼ -6%</sub> | 🟢 65% bull | 🔴 ▼ 2.7% | 🛒 Dip buy | Traders aggressively step in to catch the recent drop. |
-| 3 | ▲3 | **SPCX**<br><sub>SpaceX</sub> | 52<br><sub>🔥 +49%</sub> | 🟢 70% bull | 🔴 ▼ 2.8% | 👀 Rumor | Speculative buyers build exposure on emerging themes. |
-| 4 | ▲5 | **PLTR**<br><sub>Palantir</sub> | 40<br><sub>🔥 +82%</sub> | 🟢 60% bull | 🟢 ▲ 1.4% | 🚀 Momentum | Long term holders keep maintaining core positions. |
-| 5 | ▲2 | **DTE**<br><sub>DTE Energy</sub> | 38<br><sub>🟢▲ +15%</sub> | – | 🔴 ▼ 1.6% | – | – |
-| 6 | 🆕 | **PANW**<br><sub>Palo Alto Networks</sub> | 37 | – | 🟢 ▲ 2.7% | – | – |
-| 7 | ▼2 | **GOOG**<br><sub>Alphabet \(Google\)</sub> | 36<br><sub>🔴▼ -20%</sub> | – | 🔴 ▼ 1.3% | – | – |
-| 8 | ▼4 | **GOOGL**<br><sub>Alphabet \(Google\)</sub> | 36<br><sub>🔴▼ -44%</sub> | – | 🔴 ▼ 1.3% | – | – |
-| 9 | ▼1 | **CD**<br><sub>Chindata</sub> | 33<br><sub>🟢▲ +27%</sub> | – | 🔴 ▼ 1.9% | – | – |
-| 10 | 🆕 | **META**<br><sub>Meta Platforms \(Facebook\)</sub> | 27 | 🔴 40% bull | 🔴 ▼ 2.6% | 🚀 Momentum | Short term traders look for tactical downside setups. |
+| 1 | – | **MU**<br><sub>Micron Technology</sub> | 128<br><sub>🔴▼ -35%</sub> | – | 🔴 ▼ 2.4% | – | – |
+| 2 | – | **NVDA**<br><sub>NVIDIA</sub> | 111<br><sub>🔴▼ -22%</sub> | ⚪ 50% bull | 🔴 ▼ 1.4% | 🛒 Dip buy | retail is split between dip buyers and cautious sellers |
+| 3 | ▲2 | **DTE**<br><sub>DTE Energy</sub> | 47<br><sub>🟢▲ +24%</sub> | – | 🔴 ▼ 0.8% | – | – |
+| 4 | 🆕 | **ON**<br><sub>ON Semiconductor</sub> | 42 | – | 🔴 ▼ 2.3% | – | – |
+| 5 | 🆕 | **TSLA**<br><sub>Tesla</sub> | 41<br><sub>🔥 +78%</sub> | 🔴 35% bull | 🟢 ▲ 1.0% | 🌐 Macro | retail is holding back as sentiment cools down |
+| 6 | ▲1 | **GOOG**<br><sub>Alphabet \(Google\)</sub> | 31<br><sub>🔴▼ -14%</sub> | 🔴 30% bull | 🔴 ▼ 0.4% | 🛒 Dip buy | investors show frustration while attempting to dip buy |
+| 7 | ▼1 | **PANW**<br><sub>Palo Alto Networks</sub> | 30<br><sub>🔴▼ -17%</sub> | 🔴 30% bull | 🔴 ▼ 1.4% | 👀 Rumor | traders remain skeptical while speculation swirls |
+| 8 | ▼4 | **PLTR**<br><sub>Palantir</sub> | 26<br><sub>🔴▼ -35%</sub> | – | 🔴 ▼ 0.8% | – | – |
+| 9 | ▼6 | **SPCX**<br><sub>SpaceX</sub> | 22<br><sub>🔴▼ -58%</sub> | 🔴 30% bull | 🟢 ▲ 0.9% | 💬 Chatter | traders are staying cautious and keeping positions light |
+| 10 | ▼2 | **GOOGL**<br><sub>Alphabet \(Google\)</sub> | 21<br><sub>🔴▼ -42%</sub> | 🔴 30% bull | 🔴 ▼ 0.5% | 🛒 Dip buy | investors are growing weary after weak recent performance |
 
-<img src="assets/trend.svg?v=202612302023" alt="Retail sentiment trend over the last sessions" width="100%">
+<img src="assets/trend.svg?v=202612312039" alt="Retail sentiment trend over the last sessions" width="100%">
 
 <sub>Mentions: ApeWisdom (measured) · Prices: last session, Yahoo Finance · Mood: AI-scored from forum text</sub><br>
 <sub>Scanning 12 communities: r/wallstreetbets · r/stocks · r/investing · r/ValueInvesting · r/StockMarket · r/options · r/Superstonk · r/RobinHood · r/smallstreetbets · r/StocksAndTrading · r/Daytrading · r/pennystocks</sub>
